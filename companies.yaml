@@ -199,6 +199,41 @@
   slug: matx
   category: frontier_ai
 
+- name: Augment Code
+  ats: greenhouse
+  slug: augmentcomputing
+  category: frontier_ai
+
+- name: Imbue
+  ats: greenhouse
+  slug: imbue
+  category: frontier_ai
+
+- name: Safe Superintelligence
+  ats: ashby
+  slug: ssi
+  category: frontier_ai
+
+- name: Exa
+  ats: ashby
+  slug: exa
+  category: frontier_ai
+
+- name: Snorkel AI
+  ats: greenhouse
+  slug: snorkelai
+  category: frontier_ai
+
+- name: Arize AI
+  ats: greenhouse
+  slug: arizeai
+  category: frontier_ai
+
+- name: Abridge
+  ats: ashby
+  slug: abridge
+  category: frontier_ai
+
 # =============================================================================
 # Category II: Quantitative Finance
 # =============================================================================
@@ -461,6 +496,51 @@
   slug: baseten
   category: enterprise
 
+- name: Airtable
+  ats: greenhouse
+  slug: airtable
+  category: enterprise
+
+- name: Vanta
+  ats: ashby
+  slug: vanta
+  category: enterprise
+
+- name: Watershed
+  ats: ashby
+  slug: watershed
+  category: enterprise
+
+- name: Hex
+  ats: ashby
+  slug: hex
+  category: enterprise
+
+- name: Hightouch
+  ats: ashby
+  slug: hightouch-inc
+  category: enterprise
+
+- name: Alchemy
+  ats: ashby
+  slug: alchemy
+  category: enterprise
+
+- name: Tailscale
+  ats: greenhouse
+  slug: tailscale
+  category: enterprise
+
+- name: PlanetScale
+  ats: greenhouse
+  slug: planetscale
+  category: enterprise
+
+- name: Wealthfront
+  ats: lever
+  slug: wealthfront
+  category: enterprise
+
 # =============================================================================
 # Category IV: Applied Embodied AI and Cyber-Physical Robotics
 # =============================================================================
@@ -533,6 +613,11 @@
 - name: Nuro
   ats: greenhouse
   slug: nuro
+  category: robotics
+
+- name: Neuralink
+  ats: greenhouse
+  slug: neuralink
   category: robotics
 
 # =============================================================================
@@ -963,4 +1048,14 @@
 - name: Dropbox
   ats: greenhouse
   slug: dropbox
+  category: big_tech
+
+- name: Asana
+  ats: greenhouse
+  slug: asana
+  category: big_tech
+
+- name: StubHub
+  ats: greenhouse
+  slug: stubhubinc
   category: big_tech
