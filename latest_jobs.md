@@ -1,6 +1,6 @@
 # Latest Job Sniper Run
 
-**Run timestamp:** 2026-11-30 12:30 UTC  
+**Run timestamp:** 2026-11-30 13:28 UTC  
 **New matches this run:** 0  
 **Location filter:** US-only
 
