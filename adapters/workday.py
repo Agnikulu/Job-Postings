@@ -8,6 +8,8 @@ Notes
 - The 'wd_pod' (e.g. wd1, wd3, wd5) is visible in the public careers URL.
 - This is an undocumented but de-facto public endpoint used by every Workday
   career site. It returns JSON when Accept: application/json is sent.
+- Requests go through a browser-fingerprinted session: since 2026-11 Workday's
+  Cloudflare front answers Python HTTP clients with 429 at the first request.
 - Stops paginating when the page returns fewer than `limit` postings or
   after MAX_PAGES (a hard safety cap).
 - Workday lists at most LIST_CAP (2000) postings per query; past that offset
@@ -21,7 +23,6 @@ import logging
 import time
 from typing import Any
 
-import requests
 from tenacity import (
     retry,
     retry_if_exception_type,
@@ -33,8 +34,13 @@ from adapters.description_fetch import fetch_workday_description, map_descriptio
 from fetch_limits import max_list_pages
 from filters import should_fetch_description
 
-from .base import DEFAULT_HEADERS, DEFAULT_TIMEOUT, AdapterError, Job
-from .http_util import http_session
+from .base import DEFAULT_TIMEOUT, AdapterError, Job
+from .http_util import (
+    BrowserHTTPError,
+    BrowserRequestException,
+    BrowserSession,
+    browser_session,
+)
 
 log = logging.getLogger(__name__)
 
@@ -54,10 +60,10 @@ DETAIL_DELAY_SEC = 0.02
     reraise=True,
     stop=stop_after_attempt(3),
     wait=wait_exponential(multiplier=1, min=2, max=10),
-    retry=retry_if_exception_type(requests.RequestException),
+    retry=retry_if_exception_type(BrowserRequestException),
 )
 def _post_page(
-    session: requests.Session,
+    session: BrowserSession,
     url: str,
     offset: int,
     facets: dict[str, list[str]] | None = None,
@@ -99,7 +105,7 @@ def _workday_endpoints(company: dict[str, Any]) -> tuple[str, str, str]:
 
 
 def _list_postings(
-    session: requests.Session,
+    session: BrowserSession,
     url: str,
     name: str,
     facets: dict[str, list[str]] | None = None,
@@ -111,11 +117,11 @@ def _list_postings(
         offset = page * PAGE_SIZE
         try:
             payload = _post_page(session, url, offset, facets)
-        except requests.HTTPError as e:
+        except BrowserHTTPError as e:
             raise AdapterError(
                 f"Workday HTTP {e.response.status_code} for {name} at offset {offset}"
             ) from e
-        except requests.RequestException as e:
+        except BrowserRequestException as e:
             raise AdapterError(f"Workday network error for {name}: {e}") from e
         except ValueError as e:
             raise AdapterError(f"Workday returned invalid JSON for {name}") from e
@@ -130,7 +136,7 @@ def _list_postings(
 
 
 def _list_split_by_facet(
-    session: requests.Session,
+    session: BrowserSession,
     url: str,
     name: str,
     first: dict[str, Any],
@@ -186,8 +192,7 @@ def fetch(company: dict[str, Any]) -> list[Job]:
 
     url, site_base, cxs_base = _workday_endpoints(company)
 
-    list_headers = {**DEFAULT_HEADERS, "Content-Type": "application/json"}
-    with http_session(list_headers) as session:
+    with browser_session({"Content-Type": "application/json"}) as session:
         all_raw, first = _list_postings(session, url, name)
         if int(first.get("total") or 0) >= LIST_CAP:
             all_raw = _list_split_by_facet(session, url, name, first, all_raw)

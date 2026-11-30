@@ -54,7 +54,7 @@ def test_workday_fetch_description() -> None:
             "jobDescription": "<p>Bachelor's degree required. 2+ years experience.</p>",
         }
     }
-    with patch("adapters.description_fetch._get_json", return_value=payload):
+    with patch("adapters.description_fetch._get_workday_json", return_value=payload):
         desc = fetch_workday_description(
             "https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite",
             "/job/US-CA-Santa-Clara/Engineer_JR123",

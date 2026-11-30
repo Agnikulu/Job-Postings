@@ -6,6 +6,12 @@ Endpoint: GET https://{careers_host}/api/pcsx/search
 The API returns 10 positions per page whatever `count` asks for, so a full
 listing is ~120 pages (US only) or ~240 (worldwide). It is exempt from
 ATS_SNIPER_MAX_LIST_PAGES so the board isn't silently truncated.
+
+From GitHub Actions the API rate-limits (429) at a random page on most runs,
+for longer than the per-request retries wait. The listing then cools down and
+resumes from the same offset; if throttling outlasts THROTTLE_BUDGET_SEC the
+pages fetched so far are kept (the scraper's plunge guard stops a short
+listing from closing archived roles).
 """
 
 from __future__ import annotations
@@ -19,7 +25,6 @@ import requests
 from tenacity import (
     retry,
     retry_if_exception,
-    retry_if_exception_type,
     stop_after_attempt,
     wait_exponential,
 )
@@ -38,6 +43,8 @@ MAX_PAGES = 600
 US_LOCATION = "United States"
 PAGE_DELAY_SEC = 0.35
 DETAIL_WORKERS = 8
+THROTTLE_COOLDOWN_SEC = 60
+THROTTLE_BUDGET_SEC = 300
 
 
 def _retryable_request_error(exc: BaseException) -> bool:
@@ -105,12 +112,28 @@ def fetch(company: dict[str, Any]) -> list[Job]:
     start = 0
     total: int | None = None
     location = US_LOCATION if us_filter_enabled() else ""
+    throttled_sec = 0
     for page_num in range(MAX_PAGES):
         if page_num:
             time.sleep(PAGE_DELAY_SEC)
         try:
             payload = _get_page(base_url, domain, start, location)
         except requests.HTTPError as e:
+            if e.response.status_code == 429:
+                if throttled_sec < THROTTLE_BUDGET_SEC:
+                    log.info(
+                        "PCSX %s: throttled at start=%d; cooling down %ds",
+                        name, start, THROTTLE_COOLDOWN_SEC,
+                    )
+                    time.sleep(THROTTLE_COOLDOWN_SEC)
+                    throttled_sec += THROTTLE_COOLDOWN_SEC
+                    continue
+                if all_raw:
+                    log.warning(
+                        "PCSX %s: still throttled after %ds; keeping %d of %s postings",
+                        name, throttled_sec, len(all_raw), total if total is not None else "?",
+                    )
+                    break
             raise AdapterError(
                 f"PCSX HTTP {e.response.status_code} for {name} start={start}"
             ) from e

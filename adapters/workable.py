@@ -18,7 +18,6 @@ from tenacity import (
     wait_exponential,
 )
 
-from text_util import normalize_description
 
 from adapters.description_fetch import fetch_workable_description, map_descriptions_parallel
 from filters import should_fetch_description

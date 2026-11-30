@@ -87,25 +87,23 @@ def _turbo(value_root: dict) -> str:
 
 
 def test_shopify_decodes_postings_and_labels_americas() -> None:
-    search = _turbo({"loaderData": {"($locale)/careers": {
-        "atsLocations": [
-            {"id": "am", "name": "Americas"},
-            {"id": "ie", "name": "Ireland"},
-            {"id": "uk", "name": "United Kingdom"},
-        ],
-        "jobPostingsWithJobs": [
-            {"jobPosting": {"id": "a1", "title": "Software Engineer", "teamName": "R&D",
-                            "publishedDate": "2026-09-01",
-                            "locationIds": {"primaryLocationId": "am", "secondaryLocationIds": []}}},
-            {"jobPosting": {"id": "b2", "title": "Software Engineer", "teamName": "R&D",
-                            "locationIds": {"primaryLocationId": "ie", "secondaryLocationIds": ["uk"]}}},
+    careers = _turbo({"loaderData": {"($locale)/careers": {
+        "roles": [
+            {"id": "a1", "title": "Software Engineer", "discipline": "Engineering",
+             "location": "Remote - Americas", "locations": ["Remote - Americas"]},
+            {"id": "b2", "title": "Software Engineer", "discipline": "Engineering",
+             "location": "Remote - Ireland, United Kingdom",
+             "locations": ["Remote - Ireland, United Kingdom"]},
+            {"id": "c3", "title": "Software Engineer", "discipline": "Engineering",
+             "location": "London", "locations": ["London"]},
         ],
     }}})
     detail = _turbo({"loaderData": {"($locale)/careers/$posting": {
-        "jobPosting": {"descriptionHtml": "<p>Ship Shopify features.</p>"}}}})
+        "jobPosting": {"descriptionHtml": "<p>Ship Shopify features.</p>",
+                       "publishedDate": "2026-09-01"}}}})
 
     def fake_get(url: str) -> str:
-        return search if url == shopify.SEARCH_URL else detail
+        return careers if url == shopify.CAREERS_URL else detail
 
     with patch("adapters.shopify._get", side_effect=fake_get):
         jobs = shopify.fetch({"name": "Shopify", "category": "big_tech"})
@@ -114,7 +112,9 @@ def test_shopify_decodes_postings_and_labels_americas() -> None:
     assert by_id["a1"].location == "Americas (Remote: United States, Canada)"
     assert by_id["a1"].url == "https://www.shopify.com/careers?ashby_jid=a1"
     assert by_id["a1"].posted_at == "2026-09-01"
-    assert by_id["b2"].location == "Ireland; United Kingdom"
+    assert by_id["a1"].department == "Engineering"
+    assert by_id["b2"].location == "Remote - Ireland; Remote - United Kingdom"
+    assert by_id["c3"].location == "London"
     assert "Ship Shopify" in (by_id["a1"].description or "")
 
 
@@ -169,3 +169,52 @@ def test_pcsx_uses_careers_host() -> None:
     assert calls == [("https://careers.qualcomm.com", "qualcomm.com")]
     assert jobs[0].url == "https://careers.qualcomm.com/careers/job/7"
     assert jobs[0].ats == "eightfold_pcsx"
+
+
+def _pcsx_page(job_id: int, total: int) -> dict:
+    return {"data": {"positions": [{"id": job_id, "name": f"Software Engineer {job_id}",
+                                     "positionUrl": f"/careers/job/{job_id}"}], "count": total}}
+
+
+def _http_429():
+    import requests
+
+    resp = requests.Response()
+    resp.status_code = 429
+    return requests.HTTPError(response=resp)
+
+
+def test_pcsx_resumes_after_throttle_cooldown() -> None:
+    from adapters import microsoft
+
+    pages = [_pcsx_page(1, 2), _http_429(), _pcsx_page(2, 2)]
+    starts = []
+
+    def fake_page(base_url, domain, start, location=""):
+        starts.append(start)
+        page = pages.pop(0)
+        if isinstance(page, Exception):
+            raise page
+        return page
+
+    with patch("adapters.microsoft._get_page", side_effect=fake_page), \
+         patch("adapters.microsoft.time.sleep"), \
+         patch("adapters.microsoft.map_descriptions_parallel", return_value={}):
+        jobs = microsoft.fetch({"name": "Microsoft", "domain": "microsoft.com"})
+    assert starts == [0, 1, 1]
+    assert [j.id for j in jobs] == ["1", "2"]
+
+
+def test_pcsx_keeps_partial_listing_when_throttle_persists() -> None:
+    from adapters import microsoft
+
+    def fake_page(base_url, domain, start, location=""):
+        if start:
+            raise _http_429()
+        return _pcsx_page(1, 50)
+
+    with patch("adapters.microsoft._get_page", side_effect=fake_page), \
+         patch("adapters.microsoft.time.sleep"), \
+         patch("adapters.microsoft.map_descriptions_parallel", return_value={}):
+        jobs = microsoft.fetch({"name": "Microsoft", "domain": "microsoft.com"})
+    assert [j.id for j in jobs] == ["1"]

@@ -593,8 +593,8 @@
   category: robotics
 
 - name: Shield AI
-  ats: lever
-  slug: shieldai
+  ats: ashby
+  slug: shield  # moved off Lever (jobs.lever.co/shieldai) 2026-11
   category: robotics
 
 - name: Boston Dynamics
@@ -911,8 +911,8 @@
   linkedin_company_id: "784652"
   category: big_tech
   note: >
-    No public Ashby board; shopify.com/careers/search inlines every posting
-    in its React Router loader data, which the adapter decodes.
+    No public Ashby board; shopify.com/careers inlines every posting in its
+    React Router loader data, which the adapter decodes.
 
 - name: Broadcom
   ats: workday

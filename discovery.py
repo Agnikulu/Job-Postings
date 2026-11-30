@@ -20,6 +20,7 @@ from typing import Any
 import requests
 
 from adapters.base import DEFAULT_HEADERS
+from adapters.http_util import BrowserRequestException, browser_session
 from scraper import load_registry
 
 GH = "https://boards-api.greenhouse.io/v1/boards/{slug}/jobs"
@@ -534,12 +535,12 @@ def _workday_jobs_url(company: dict[str, Any]) -> str:
 def _check_workday(company: dict[str, Any]) -> tuple[int, int]:
     url = _workday_jobs_url(company)
     try:
-        r = requests.post(
-            url,
-            json={"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""},
-            headers={**DEFAULT_HEADERS, "Content-Type": "application/json"},
-            timeout=15,
-        )
+        with browser_session({"Content-Type": "application/json"}) as session:
+            r = session.post(
+                url,
+                json={"appliedFacets": {}, "limit": 1, "offset": 0, "searchText": ""},
+                timeout=15,
+            )
         count = 0
         if r.ok:
             try:
@@ -547,7 +548,7 @@ def _check_workday(company: dict[str, Any]) -> tuple[int, int]:
             except ValueError:
                 count = -1
         return r.status_code, count
-    except requests.RequestException:
+    except BrowserRequestException:
         return 0, 0
 
 

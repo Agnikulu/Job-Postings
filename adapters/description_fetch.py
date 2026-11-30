@@ -19,6 +19,7 @@ from tenacity import (
 )
 
 from adapters.base import DEFAULT_HEADERS, DEFAULT_TIMEOUT
+from adapters.http_util import BrowserRequestException, BrowserSession, new_browser_session
 from text_util import normalize_description
 
 log = logging.getLogger(__name__)
@@ -44,6 +45,13 @@ def _html_session() -> requests.Session:
         session = requests.Session()
         session.headers.update({**DEFAULT_HEADERS, "Accept": "text/html,application/json,*/*"})
         _thread_local.html_session = session
+    return session
+
+def _browser_json_session() -> BrowserSession:
+    session = getattr(_thread_local, "browser_json_session", None)
+    if session is None:
+        session = new_browser_session({"Accept": "application/json"})
+        _thread_local.browser_json_session = session
     return session
 
 _GOOGLE_DETAIL_DS0 = re.compile(
@@ -96,13 +104,26 @@ def _get_html(url: str, *, referer: str | None = None) -> str:
 WORKDAY_DETAIL_TIMEOUT = 35
 
 
+@retry(
+    reraise=True,
+    stop=stop_after_attempt(3),
+    wait=wait_exponential(multiplier=1, min=1, max=8),
+    retry=retry_if_exception_type(BrowserRequestException),
+)
+def _get_workday_json(url: str) -> dict[str, Any]:
+    # Workday rejects Python's TLS fingerprint; see adapters/workday.py.
+    resp = _browser_json_session().get(url, timeout=WORKDAY_DETAIL_TIMEOUT)
+    resp.raise_for_status()
+    payload = resp.json()
+    if not isinstance(payload, dict):
+        raise ValueError(f"Expected JSON object from {url}")
+    return payload
+
+
 def fetch_workday_description(cxs_base: str, external_path: str) -> str | None:
     if not external_path:
         return None
-    payload = _get_json(
-        f"{cxs_base}{external_path}",
-        timeout=WORKDAY_DETAIL_TIMEOUT,
-    )
+    payload = _get_workday_json(f"{cxs_base}{external_path}")
     raw = (payload.get("jobPostingInfo") or {}).get("jobDescription")
     return normalize_description(raw, is_html=True)
 
