@@ -22,8 +22,8 @@ how to fork, how to add companies, and how filtering works.
 - **Open positions:** 579
 - **All-time tracked:** 1022
 - **Active companies:** 178
-- **Last run (raw / matched):** 49053 postings fetched, 569 passed filters
-- **Last updated:** `2026-12-01 22:26 UTC`
+- **Last run (raw / matched):** 49056 postings fetched, 569 passed filters
+- **Last updated:** `2026-12-01 23:26 UTC`
 
 ## Legend
 
@@ -40,8 +40,8 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
-| IMC Trading | 2027 Launchpad Quant Trading Program 🇺🇸 | Chicago, United States | greenhouse | - | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101) | Dec 01, 2026 |
 | IMC Trading | 2027 Launchpad Software Engineer Program 🇺🇸 | Chicago, United States | greenhouse | - | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | Dec 01, 2026 |
+| IMC Trading | 2027 Launchpad Quant Trading Program 🇺🇸 | Chicago, United States | greenhouse | - | [Apply](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101) | Dec 01, 2026 |
 | AMD | Custom Circuit Design Engineer 🇺🇸 | US,CA,San Jose | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/97851) | Dec 01, 2026 |
 | Genesis Therapeutics | Software Engineer, Core Infrastructure and Operations Platform 🇺🇸 | San Carlos, CA | ashby | - | [Apply](https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4) | Dec 01, 2026 |
 | Wealthfront | Data Scientist, Marketing 🇺🇸 | Palo Alto, CA | lever | - | [Apply](https://jobs.lever.co/wealthfront/367b310e-0aa2-4eb2-9587-908069ab099d) | Nov 30, 2026 |
