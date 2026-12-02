@@ -1,6 +1,6 @@
 # Latest Job Sniper Run
 
-**Run timestamp:** 2026-12-02 22:24 UTC  
+**Run timestamp:** 2026-12-02 23:26 UTC  
 **New matches this run:** 1  
 **Location filter:** US-only
 
@@ -10,4 +10,4 @@ Grouped by company (sorted by match count):
 
 ## Adobe - 1 new (1 technical)
 
-- **[TECH]** [2027 University Graduate - Research Scientist/Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) - *San Jose*
+- **[TECH]** [2027 University Graduate - Applied Scientist](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) - *Seattle*
