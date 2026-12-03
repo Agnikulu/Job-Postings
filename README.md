@@ -22,8 +22,8 @@ how to fork, how to add companies, and how filtering works.
 - **Open positions:** 587
 - **All-time tracked:** 1036
 - **Active companies:** 178
-- **Last run (raw / matched):** 50382 postings fetched, 577 passed filters
-- **Last updated:** `2026-12-03 20:28 UTC`
+- **Last run (raw / matched):** 50427 postings fetched, 577 passed filters
+- **Last updated:** `2026-12-03 21:25 UTC`
 
 ## Legend
 
@@ -41,7 +41,7 @@ how to fork, how to add companies, and how filtering works.
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
 | AMD | Fellow, Software Development Engineering 🇺🇸 | US,CA,Santa Clara | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/103914) | Dec 03, 2026 |
-| AMD | Fellow Firmware Engineering 🇺🇸 | US,CA,Santa Clara | jibe | PhD | [Apply](https://careers.amd.com/careers-home/jobs/96389) | Dec 03, 2026 |
+| AMD | Fellow Firmware Engineering 🇺🇸 | US,CA,Santa Clara | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/96389) | Dec 03, 2026 |
 | Apple | Camera Frameworks Engineer - Camera and Photos 🇺🇸 | Seattle, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200697588-3337/camera-frameworks-engineer-camera-and-photos) | Dec 03, 2026 |
 | Adobe | 2027 University Graduate - Applied Scientist 🇺🇸 | Seattle | workday | New Grad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Applied-Scientist_R173577) | Dec 02, 2026 |
 | Adobe | 2027 University Graduate - Research Scientist/Engineer 🇺🇸 | San Jose | workday | New Grad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589) | Dec 02, 2026 |
