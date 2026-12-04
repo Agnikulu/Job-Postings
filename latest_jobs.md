@@ -1,6 +1,6 @@
 # Latest Job Sniper Run
 
-**Run timestamp:** 2026-12-03 23:26 UTC  
+**Run timestamp:** 2026-12-04 00:55 UTC  
 **New matches this run:** 2  
 **Location filter:** US-only
 
@@ -8,10 +8,7 @@
 Grouped by company (sorted by match count):
 
 
-## Aurora Innovation - 1 new (1 technical)
+## Nvidia - 2 new (2 technical)
 
-- **[TECH]** [Software Engineer - Customer Experience](https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e) - *Dallas, TX*
-
-## Qualcomm - 1 new (1 technical)
-
-- **[TECH]** [Engineer,  Reliability](https://careers.qualcomm.com/careers/job/446722315862) - *San Diego, CA, US*
+- **[TECH]** [Applied AI Engineer, Hardware Infrastructure - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) - *US, CA, Santa Clara*
+- **[TECH]** [C++ Software Engineer, Chip Design Tools - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) - *US, CA, Santa Clara*
