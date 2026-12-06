@@ -234,6 +234,26 @@
   slug: abridge
   category: frontier_ai
 
+- name: Poolside
+  ats: ashby
+  slug: poolside
+  category: frontier_ai
+
+- name: Factory AI
+  ats: ashby
+  slug: factory
+  category: frontier_ai
+
+- name: Applied Compute
+  ats: ashby
+  slug: Applied Compute
+  category: frontier_ai
+
+- name: fal
+  ats: ashby
+  slug: fal-ai
+  category: frontier_ai
+
 # =============================================================================
 # Category II: Quantitative Finance
 # =============================================================================
@@ -539,6 +559,11 @@
 - name: Wealthfront
   ats: lever
   slug: wealthfront
+  category: enterprise
+
+- name: Faire
+  ats: greenhouse
+  slug: faire
   category: enterprise
 
 # =============================================================================
