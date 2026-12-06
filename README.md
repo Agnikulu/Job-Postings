@@ -22,8 +22,8 @@ how to fork, how to add companies, and how filtering works.
 - **Open positions:** 589
 - **All-time tracked:** 1047
 - **Active companies:** 178
-- **Last run (raw / matched):** 43968 postings fetched, 536 passed filters
-- **Last updated:** `2026-12-06 20:21 UTC`
+- **Last run (raw / matched):** 46090 postings fetched, 566 passed filters
+- **Last updated:** `2026-12-06 21:19 UTC`
 
 ## Legend
 
@@ -49,6 +49,7 @@ how to fork, how to add companies, and how filtering works.
 | Nvidia | Developer Technology Engineer, Compute Compression and Data Processing – New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999) | Dec 03, 2026 |
 | Nvidia | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) | Dec 03, 2026 |
 | Nvidia | C++ Software Engineer, Chip Design Tools - New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) | Dec 03, 2026 |
+| Qualcomm | Engineer,  Reliability 🇺🇸 | San Diego, CA, US | eightfold_pcsx | Masters | [Apply](https://careers.qualcomm.com/careers/job/446722315862) | Dec 03, 2026 |
 | Aurora Innovation | Software Engineer - Customer Experience 🇺🇸 | Dallas, TX | ashby | - | [Apply](https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e) | Dec 03, 2026 |
 | AMD | Fellow, Software Development Engineering 🇺🇸 | US,CA,Santa Clara | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/103914) | Dec 03, 2026 |
 | AMD | Fellow Firmware Engineering 🇺🇸 | US,CA,Santa Clara | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/96389) | Dec 03, 2026 |
@@ -185,7 +186,6 @@ how to fork, how to add companies, and how filtering works.
 | Atlassian | Data Engineer, 2027 Graduate U.S 🇺🇸 | Seattle - United States - Seattle, Washington United States | atlassian | BS Student | [Apply](https://www.atlassian.com/company/careers/details/25998) | Oct 06, 2026 |
 | AMD | Storage & Virtualization Engineer 🇺🇸 | US,TX,Austin | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/93046) | Oct 06, 2026 |
 | SpaceX | Application Software Engineer, Employee Experience 🇺🇸 | Hawthorne, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8873383002?gh_jid=8873383002) | Oct 06, 2026 |
-| Nvidia | GPU PCIe and Boot Architect - New College Grad 2027 🇺🇸 | 2 Locations | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/GPU-PCIe-and-Boot-Architect---New-College-Grad-2027_JR2026276) | Oct 06, 2026 |
 | Nvidia | High Speed SerDes Validation Engineer - New College Grad 2026 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/High-Speed-SerDes-Validation-Engineer---New-College-Grad-2026_JR2026800) | Oct 06, 2026 |
 | Rubrik | Software Engineer - Product Platform Security 🇺🇸 | Palo Alto, CA | greenhouse | - | [Apply](https://www.rubrik.com/company/careers/departments/job.8243737?gh_jid=8243737) | Oct 06, 2026 |
 | Nvidia | Formal Verification Engineer - New College Grad 2026 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Formal-Verification-Engineer---New-College-Grad-2026_JR2020837) | Oct 06, 2026 |
@@ -637,7 +637,6 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
-| ~~Qualcomm~~ | ~~Engineer,  Reliability 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | Masters | Closed | Dec 03, 2026 |
 | ~~Nvidia~~ | ~~Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 🇺🇸~~ | 2 Locations | workday | New Grad | Closed | Dec 01, 2026 |
 | ~~Wealthfront~~ | ~~Data Scientist, Marketing 🇺🇸~~ | Palo Alto, CA | lever | - | Closed | Nov 30, 2026 |
 | ~~Stripe~~ | ~~Software Engineer, Core Technology 🇺🇸~~ | South San Francisco, CA | greenhouse | - | Closed | Nov 23, 2026 |
@@ -789,6 +788,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Apple~~ | ~~CAD Engineer - Signoff Infrastructure 🇺🇸~~ | Various Locations within San Francisco Bay Area | apple | - | Closed | Oct 07, 2026 |
 | ~~Nvidia~~ | ~~Systems Software Engineer,  AI and Cloud - New College Grad 2026 🇺🇸~~ | US, CA, Santa Clara | workday | New Grad | Closed | Oct 06, 2026 |
 | ~~Shield AI~~ | ~~Software Development Engineer - New Graduate 🇺🇸~~ | San Diego, California | lever | New Grad | Closed | Oct 06, 2026 |
+| ~~Nvidia~~ | ~~GPU PCIe and Boot Architect - New College Grad 2027 🇺🇸~~ | 2 Locations | workday | New Grad | Closed | Oct 06, 2026 |
 | ~~Affirm~~ | ~~Software Engineer, Early Career (SF) 🇺🇸~~ | San Francisco, California, United States | greenhouse | New Grad | Closed | Oct 06, 2026 |
 | ~~Roblox~~ | ~~Software Engineer, Test Frameworks & Tooling 🇺🇸~~ | San Mateo, CA, United States | greenhouse | - | Closed | Oct 06, 2026 |
 | ~~Affirm~~ | ~~Software Engineer, Early Career (NYC) 🇺🇸~~ | New York, New York, United States | greenhouse | New Grad | Closed | Oct 06, 2026 |
