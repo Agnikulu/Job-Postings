@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 589
-- **All-time tracked:** 1049
+- **Open positions:** 591
+- **All-time tracked:** 1051
 - **Active companies:** 183
-- **Last run (raw / matched):** 48031 postings fetched, 579 passed filters
-- **Last updated:** `2026-12-07 10:24 UTC`
+- **Last run (raw / matched):** 45858 postings fetched, 549 passed filters
+- **Last updated:** `2026-12-07 11:26 UTC`
 
 ## Legend
 
@@ -40,6 +40,8 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| Apple | HID Interaction Algorithms Engineer 🇺🇸 | Cupertino, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200696036-0836/hid-interaction-algorithms-engineer) | Dec 07, 2026 |
+| Apple | HID Interaction Algorithms Engineer 🇺🇸 | Sunnyvale, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200696036-3956/hid-interaction-algorithms-engineer) | Dec 07, 2026 |
 | Shield AI | Engineer I, Software Integration - New Grad - 6214 🇺🇸 | Arlington, VA, US | ashby | PhD Student, MS Student, BS Student, New Grad | [Apply](https://jobs.ashbyhq.com/shield/bffebf59-65b7-4f4f-805e-a9cdf0d2b252) | Dec 07, 2026 |
 | Pure Storage | Firmware Engineer - Escalations and Sustaining 🇺🇸 | Santa Clara, California | greenhouse | - | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8444147) | Dec 04, 2026 |
 | Apptronik | Robot Learning Engineer - Dexterous Manipulation 🇺🇸 | Austin, TX | greenhouse | - | [Apply](https://boards.greenhouse.io/apptronik/jobs/6281228004?gh_jid=6281228004) | Dec 04, 2026 |
