@@ -1,13 +1,9 @@
 # Latest Job Sniper Run
 
-**Run timestamp:** 2026-12-07 20:23 UTC  
-**New matches this run:** 1  
+**Run timestamp:** 2026-12-07 21:22 UTC  
+**New matches this run:** 0  
 **Location filter:** US-only
 
 
-Grouped by company (sorted by match count):
+_No new early-career roles since the last run._
 
-
-## Qualcomm - 1 new (1 technical)
-
-- **[TECH]** [Engineering Technician](https://careers.qualcomm.com/careers/job/446722544428) - *San Diego, CA, US*
