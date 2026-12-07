@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 590
+- **Open positions:** 589
 - **All-time tracked:** 1054
 - **Active companies:** 183
-- **Last run (raw / matched):** 47603 postings fetched, 548 passed filters
-- **Last updated:** `2026-12-07 22:22 UTC`
+- **Last run (raw / matched):** 49831 postings fetched, 578 passed filters
+- **Last updated:** `2026-12-07 23:23 UTC`
 
 ## Legend
 
@@ -56,7 +56,6 @@ how to fork, how to add companies, and how filtering works.
 | Nvidia | Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-AI-Engineer--Hardware-Infrastructure---New-College-Grad-2027_JR2030766) | Dec 03, 2026 |
 | Nvidia | C++ Software Engineer, Chip Design Tools - New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/C---Software-Engineer--Chip-Design-Tools---New-College-Grad-2027_JR2027661) | Dec 03, 2026 |
 | Qualcomm | Engineer,  Reliability 🇺🇸 | San Diego, CA, US | eightfold_pcsx | Masters | [Apply](https://careers.qualcomm.com/careers/job/446722315862) | Dec 03, 2026 |
-| Aurora Innovation | Software Engineer - Customer Experience 🇺🇸 | Dallas, TX | ashby | - | [Apply](https://jobs.ashbyhq.com/aurora-operations-inc/dff3de6a-d620-46ce-88b6-347f433f370e) | Dec 03, 2026 |
 | AMD | Fellow, Software Development Engineering 🇺🇸 | US,CA,Santa Clara | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/103914) | Dec 03, 2026 |
 | AMD | Fellow Firmware Engineering 🇺🇸 | US,CA,Santa Clara | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/96389) | Dec 03, 2026 |
 | Apple | Camera Frameworks Engineer - Camera and Photos 🇺🇸 | Seattle, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200697588-3337/camera-frameworks-engineer-camera-and-photos) | Dec 03, 2026 |
@@ -633,11 +632,12 @@ how to fork, how to add companies, and how filtering works.
 
 
 <details>
-<summary><b>Closed positions (464)</b> &mdash; click to expand</summary>
+<summary><b>Closed positions (465)</b> &mdash; click to expand</summary>
 
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| ~~Aurora Innovation~~ | ~~Software Engineer - Customer Experience 🇺🇸~~ | Dallas, TX | ashby | - | Closed | Dec 03, 2026 |
 | ~~Nvidia~~ | ~~Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 🇺🇸~~ | 2 Locations | workday | New Grad | Closed | Dec 01, 2026 |
 | ~~Wealthfront~~ | ~~Data Scientist, Marketing 🇺🇸~~ | Palo Alto, CA | lever | - | Closed | Nov 30, 2026 |
 | ~~Stripe~~ | ~~Software Engineer, Core Technology 🇺🇸~~ | South San Francisco, CA | greenhouse | - | Closed | Nov 23, 2026 |
