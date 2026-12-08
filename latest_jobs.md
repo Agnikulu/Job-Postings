@@ -1,13 +1,9 @@
 # Latest Job Sniper Run
 
-**Run timestamp:** 2026-12-08 07:24 UTC  
-**New matches this run:** 1  
+**Run timestamp:** 2026-12-08 08:28 UTC  
+**New matches this run:** 0  
 **Location filter:** US-only
 
 
-Grouped by company (sorted by match count):
+_No new early-career roles since the last run._
 
-
-## Uber - 1 new (1 technical)
-
-- **[TECH]** [Software Engineer I - AV Labs - Platform](https://jobs.uber.com/en/jobs/305890) - *Sunnyvale, CA, United States*
