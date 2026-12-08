@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 592
-- **All-time tracked:** 1058
+- **Open positions:** 591
+- **All-time tracked:** 1059
 - **Active companies:** 183
-- **Last run (raw / matched):** 48186 postings fetched, 565 passed filters
-- **Last updated:** `2026-12-08 15:23 UTC`
+- **Last run (raw / matched):** 51572 postings fetched, 580 passed filters
+- **Last updated:** `2026-12-08 16:30 UTC`
 
 ## Legend
 
@@ -40,6 +40,7 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| OpenAI | 2026 Data Center OpenHouse, Eastland, Texas 🇺🇸 | US - Remote | ashby | - | [Apply](https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26) | Dec 08, 2026 |
 | Uber | Software Engineer I - AV Labs - Platform 🇺🇸 | Sunnyvale, CA, United States | uber | Early Career | [Apply](https://jobs.uber.com/en/jobs/305890) | Dec 08, 2026 |
 | Uber | Machine Learning Engineer I - Semantics, AV Labs 🇺🇸 | Sunnyvale, CA, United States | uber | Early Career | [Apply](https://jobs.uber.com/en/jobs/305884) | Dec 08, 2026 |
 | Qualcomm | #Engineer, Full-Stack Platform Development 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722333246) | Dec 07, 2026 |
@@ -83,7 +84,6 @@ how to fork, how to add companies, and how filtering works.
 | Arm Holdings | SoC Infrastructure Design & Integration Fellow 🇺🇸 | Austin, Texas, United States<br>San Diego, California, United States<br>Raleigh, North Carolina, United States<br>Chandler, Arizona, United States | radancy | - | [Apply](https://careers.arm.com/job/austin/soc-infrastructure-design-and-integration-fellow/33099/103695680432) | Nov 23, 2026 |
 | Roblox | Software Engineer, Data Tooling 🇺🇸 | San Mateo, CA, United States | greenhouse | - | [Apply](https://careers.roblox.com/jobs/8395051?gh_jid=8395051) | Nov 23, 2026 |
 | Affirm | Software Engineer I, Backend (Streaming Infra) 🇺🇸 | Remote US | greenhouse | Early Career | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8201469003) | Nov 20, 2026 |
-| Zscaler | Software Development Engineer 🇺🇸 | Santa Clara, California, USA | greenhouse | - | [Apply](https://job-boards.greenhouse.io/zscaler/jobs/5283494007) | Nov 20, 2026 |
 | Apple | AR/VR Software Engineer - Spatial System UI, Vision Products Software 🇺🇸 | Boulder, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200696147-0365/ar-vr-software-engineer-spatial-system-ui-vision-products-software) | Nov 20, 2026 |
 | Apple | AR/VR Software Engineer - Spatial System UI, Vision Products Software 🇺🇸 | Sunnyvale, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200696147-3956/ar-vr-software-engineer-spatial-system-ui-vision-products-software) | Nov 20, 2026 |
 | Apple | Software Engineer - Machine Learning and Intelligent Engineering Workflows 🇺🇸 | San Diego, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200696049-3543/software-engineer-machine-learning-and-intelligent-engineering-workflows) | Nov 19, 2026 |
@@ -570,7 +570,6 @@ how to fork, how to add companies, and how filtering works.
 | Anduril | Manufacturing Software Engineer, Intelligence Systems 🇺🇸 | Santa Ana, California, United States | greenhouse | MS Student | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5111318007?gh_jid=5111318007) | Apr 24, 2026 |
 | SpaceX | RF Software Engineer (Starshield) 🇺🇸 | Hawthorne, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8517637002?gh_jid=8517637002) | Apr 22, 2026 |
 | SpaceX | Embedded Software Engineer, OS/Platform (Starlink) 🇺🇸 | Bastrop, TX | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8511391002?gh_jid=8511391002) | Apr 21, 2026 |
-| OpenAI | Performance Modeling Engineer ~2 🇺🇸 | San Francisco | ashby | - | [Apply](https://jobs.ashbyhq.com/openai/4f6be73e-9a1d-4ec6-8b0e-b2af0b4becfb) | Apr 20, 2026 |
 | Voleon | Data Scientist 🇺🇸 | Berkeley, CA | ashby | - | [Apply](https://jobs.ashbyhq.com/voleon/397d52ad-d965-4475-b869-a8de53600d9a) | Apr 17, 2026 |
 | Apple | Gate-level SigEM/SEB/FIT CAD Engineer 🇺🇸 | Austin Metro Area, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200658138-0240/gate-level-sigem-seb-fit-cad-engineer) | Apr 15, 2026 |
 | Apple | Gate-level SigEM/SEB/FIT CAD Engineer 🇺🇸 | San Francisco Bay Area, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200658138-3401/gate-level-sigem-seb-fit-cad-engineer) | Apr 15, 2026 |
@@ -635,7 +634,7 @@ how to fork, how to add companies, and how filtering works.
 
 
 <details>
-<summary><b>Closed positions (466)</b> &mdash; click to expand</summary>
+<summary><b>Closed positions (468)</b> &mdash; click to expand</summary>
 
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
@@ -646,6 +645,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Wealthfront~~ | ~~Data Scientist, Marketing 🇺🇸~~ | Palo Alto, CA | lever | - | Closed | Nov 30, 2026 |
 | ~~Stripe~~ | ~~Software Engineer, Core Technology 🇺🇸~~ | South San Francisco, CA | greenhouse | - | Closed | Nov 23, 2026 |
 | ~~Optiver~~ | ~~FutureFocus: Quants (Trading & Research) 2027 🇺🇸~~ | Chicago | optiver | - | Closed | Nov 20, 2026 |
+| ~~Zscaler~~ | ~~Software Development Engineer 🇺🇸~~ | Santa Clara, California, USA | greenhouse | - | Closed | Nov 20, 2026 |
 | ~~Optiver~~ | ~~FutureFocus: Quants (Trading & Research) 2027 🇺🇸~~ | Chicago | optiver | - | Closed | Nov 20, 2026 |
 | ~~Broadcom~~ | ~~Mainframe Software Engineer 🇺🇸~~ | 2 Locations | workday | - | Closed | Nov 19, 2026 |
 | ~~Qualcomm~~ | ~~Embedded Systems Software Engineer 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Nov 18, 2026 |
@@ -1072,6 +1072,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Cerebras~~ | ~~Member of Technical Staff (Software Engineer) 🇺🇸~~ | Sunnyvale, CA | ashby | - | Closed | May 08, 2026 |
 | ~~SpaceX~~ | ~~Embedded Software Engineer, OS/Platform (Starshield) 🇺🇸~~ | Hawthorne, CA | greenhouse | - | Closed | May 05, 2026 |
 | ~~Apptronik~~ | ~~Robotics Test Engineer 🇺🇸~~ | Onsite - Austin, TX | greenhouse | - | Closed | May 05, 2026 |
+| ~~OpenAI~~ | ~~Performance Modeling Engineer ~2 🇺🇸~~ | San Francisco | ashby | - | Closed | Apr 20, 2026 |
 | ~~Voleon~~ | ~~Data Scientist (USA-Remote) 🇺🇸~~ | Remote, United States | ashby | - | Closed | Apr 17, 2026 |
 | ~~Voleon~~ | ~~Data Scientist (New York) 🇺🇸~~ | New York City, New York | ashby | - | Closed | Apr 17, 2026 |
 | ~~Apple~~ | ~~Machine Learning Engineer - Visual Agents - Special Projects 🇺🇸~~ | Cupertino, United States of America | apple | - | Closed | Apr 17, 2026 |
