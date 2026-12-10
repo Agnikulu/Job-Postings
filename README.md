@@ -20,10 +20,10 @@ how to fork, how to add companies, and how filtering works.
 ## Stats
 
 - **Open positions:** 588
-- **All-time tracked:** 1068
+- **All-time tracked:** 1069
 - **Active companies:** 183
-- **Last run (raw / matched):** 43463 postings fetched, 534 passed filters
-- **Last updated:** `2026-12-10 15:25 UTC`
+- **Last run (raw / matched):** 45031 postings fetched, 544 passed filters
+- **Last updated:** `2026-12-10 16:25 UTC`
 
 ## Legend
 
@@ -40,11 +40,11 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| Qualcomm | Associate Data Scientist 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722543799) | Dec 10, 2026 |
 | Qualcomm | Machine Learning, Engineer – Model Optimization & Quantization 🇺🇸 | Santa Clara, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446720702341) | Dec 09, 2026 |
 | CoreWeave | Software Engineer, Infrastructure Execute 🇺🇸 | New York, NY / San Francisco, CA / Bellevue, WA | greenhouse | - | [Apply](https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006) | Dec 09, 2026 |
 | Cerebras | Power Validation Engineer New Grad 🇺🇸 | Sunnyvale, CA | ashby | New Grad | [Apply](https://jobs.ashbyhq.com/cerebras/fb789d52-a72d-4d70-bdd1-44d290980490) | Dec 09, 2026 |
 | Apple | Software Engineer - Core OS Telemetry, CoreOS 🇺🇸 | San Diego, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200664148-3543/software-engineer-core-os-telemetry-coreos) | Dec 08, 2026 |
-| Tower Research Capital | AI Data Engineer 🇺🇸 | New York | greenhouse | - | [Apply](https://www.tower-research.com/open-positions/?gh_jid=8446984) | Dec 08, 2026 |
 | OpenAI | 2026 Data Center OpenHouse, Eastland, Texas 🇺🇸 | US - Remote | ashby | - | [Apply](https://jobs.ashbyhq.com/openai/c3c752e9-e996-40b0-b0d3-be58aa209d26) | Dec 08, 2026 |
 | Uber | Software Engineer I - AV Labs - Platform 🇺🇸 | Sunnyvale, CA, United States | uber | Early Career | [Apply](https://jobs.uber.com/en/jobs/305890) | Dec 08, 2026 |
 | Uber | Machine Learning Engineer I - Semantics, AV Labs 🇺🇸 | Sunnyvale, CA, United States | uber | Early Career | [Apply](https://jobs.uber.com/en/jobs/305884) | Dec 08, 2026 |
@@ -631,13 +631,14 @@ how to fork, how to add companies, and how filtering works.
 
 
 <details>
-<summary><b>Closed positions (480)</b> &mdash; click to expand</summary>
+<summary><b>Closed positions (481)</b> &mdash; click to expand</summary>
 
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
 | ~~Nvidia~~ | ~~Deep Learning Computer Architect - New College Grad 2027 🇺🇸~~ | 2 Locations | workday | New Grad | Closed | Dec 09, 2026 |
 | ~~Intuit~~ | ~~Software Engineer 1, Distributed Tracing Platform 🇺🇸~~ | San Diego, California | radancy | Early Career | Closed | Dec 08, 2026 |
+| ~~Tower Research Capital~~ | ~~AI Data Engineer 🇺🇸~~ | New York | greenhouse | - | Closed | Dec 08, 2026 |
 | ~~Adobe~~ | ~~2027 University Graduate - Research Scientist/Engineer 🇺🇸~~ | San Jose | workday | New Grad | Closed | Dec 07, 2026 |
 | ~~Adobe~~ | ~~2027 University Graduate - Research Scientist 🇺🇸~~ | San Jose | workday | New Grad | Closed | Dec 07, 2026 |
 | ~~Nvidia~~ | ~~AI and Quant DevTech Engineer - New College Grad 2027 🇺🇸~~ | 3 Locations | workday | New Grad | Closed | Dec 03, 2026 |
