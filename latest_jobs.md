@@ -1,13 +1,9 @@
 # Latest Job Sniper Run
 
-**Run timestamp:** 2026-12-10 16:25 UTC  
-**New matches this run:** 1  
+**Run timestamp:** 2026-12-10 17:25 UTC  
+**New matches this run:** 0  
 **Location filter:** US-only
 
 
-Grouped by company (sorted by match count):
+_No new early-career roles since the last run._
 
-
-## Qualcomm - 1 new (1 technical)
-
-- **[TECH]** [Associate Data Scientist](https://careers.qualcomm.com/careers/job/446722543799) - *San Diego, CA, US*
