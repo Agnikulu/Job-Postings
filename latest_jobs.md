@@ -1,9 +1,13 @@
 # Latest Job Sniper Run
 
-**Run timestamp:** 2026-12-11 17:28 UTC  
-**New matches this run:** 0  
+**Run timestamp:** 2026-12-11 18:32 UTC  
+**New matches this run:** 1  
 **Location filter:** US-only
 
 
-_No new early-career roles since the last run._
+Grouped by company (sorted by match count):
 
+
+## Pure Storage - 1 new (1 technical)
+
+- **[TECH]** [Software Engineer, Hyperscale CI and Testfleet Support](https://job-boards.greenhouse.io/purestorage/jobs/8442717) - *Santa Clara, California*
