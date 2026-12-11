@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 578
+- **Open positions:** 577
 - **All-time tracked:** 1075
 - **Active companies:** 183
-- **Last run (raw / matched):** 48142 postings fetched, 569 passed filters
-- **Last updated:** `2026-12-11 18:32 UTC`
+- **Last run (raw / matched):** 48603 postings fetched, 568 passed filters
+- **Last updated:** `2026-12-11 19:24 UTC`
 
 ## Legend
 
@@ -472,7 +472,6 @@ how to fork, how to add companies, and how filtering works.
 | SpaceX | Data Engineer (Starlink) 🇺🇸 | Bastrop, TX | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8626535002?gh_jid=8626535002) | Jul 09, 2026 |
 | SpaceX | Integration & Test Engineer (Fairings) 🇺🇸 | Vandenberg, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8609453002?gh_jid=8609453002) | Jul 08, 2026 |
 | Jump Trading | Campus Systems Engineer (Full-Time) 🇺🇸 | Chicago | greenhouse | New Grad | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8008112) | Jul 08, 2026 |
-| Jump Trading | Campus AI Research Engineer (Full-Time) 🇺🇸 | Chicago<br>New York | greenhouse | New Grad | [Apply](https://www.jumptrading.com/hr/job?gh_jid=8052313) | Jul 08, 2026 |
 | Tesla | Engineering Technician, Vehicle Cabin 🇺🇸 | Fremont, CA | linkedin | - | [Apply](https://www.linkedin.com/jobs/view/4433886752) | Jul 06, 2026 |
 | SpaceX | Software Engineer, Product Development (Starshield) 🇺🇸 | Hawthorne, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8621621002?gh_jid=8621621002) | Jul 06, 2026 |
 | SpaceX | Software Engineer (Starshield) - Top Secret Clearance 🇺🇸 | Hawthorne, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8621649002?gh_jid=8621649002) | Jul 06, 2026 |
@@ -621,7 +620,7 @@ how to fork, how to add companies, and how filtering works.
 
 
 <details>
-<summary><b>Closed positions (497)</b> &mdash; click to expand</summary>
+<summary><b>Closed positions (498)</b> &mdash; click to expand</summary>
 
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
@@ -1063,6 +1062,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Akuna Capital~~ | ~~Software Engineer (Entry-Level) - Python 🇺🇸~~ | Chicago, IL | greenhouse | New Grad | Closed | Jul 13, 2026 |
 | ~~Jane Street~~ | ~~Hardware Engineer (FPGA/ASIC) 🇺🇸~~ | New York, New York, United States | greenhouse | - | Closed | Jul 10, 2026 |
 | ~~Applied Intuition~~ | ~~OTA Validation Engineer 🇺🇸~~ | Sunnyvale | ashby | - | Closed | Jul 09, 2026 |
+| ~~Jump Trading~~ | ~~Campus AI Research Engineer (Full-Time) 🇺🇸~~ | Chicago<br>New York | greenhouse | New Grad | Closed | Jul 08, 2026 |
 | ~~Jump Trading~~ | ~~Campus AI Research Engineer – Deep Learning (Full-Time) 🇺🇸~~ | Chicago<br>New York | greenhouse | New Grad | Closed | Jul 08, 2026 |
 | ~~Jane Street~~ | ~~Software Engineer 🇺🇸~~ | New York, New York, United States | greenhouse | - | Closed | Jul 06, 2026 |
 | ~~Akuna Capital~~ | ~~Junior Quantitative Risk Analyst 🇺🇸~~ | Chicago | greenhouse | - | Closed | Jul 06, 2026 |
