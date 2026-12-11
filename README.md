@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 575
-- **All-time tracked:** 1072
+- **Open positions:** 576
+- **All-time tracked:** 1073
 - **Active companies:** 183
-- **Last run (raw / matched):** 47626 postings fetched, 535 passed filters
-- **Last updated:** `2026-12-11 00:45 UTC`
+- **Last run (raw / matched):** 45906 postings fetched, 525 passed filters
+- **Last updated:** `2026-12-11 01:28 UTC`
 
 ## Legend
 
@@ -40,6 +40,7 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| Roblox | [2027] Data Scientist - PhD Early Career - Economy 🇺🇸 | San Mateo, CA, United States | greenhouse | PhD Student, New Grad | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | Dec 10, 2026 |
 | Qualcomm | IPS Hardware Support Engineering Technician 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722597237) | Dec 10, 2026 |
 | Marvell | Digital IC Design Engineer - Early Career 🇺🇸 | Westborough, MA | workday | New Grad | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Westborough-MA/Digital-IC-Design-Engineer---Early-Career_2605497) | Dec 10, 2026 |
 | Apple | AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software 🇺🇸 | Sunnyvale, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200698930-3956/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software) | Dec 10, 2026 |
