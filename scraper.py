@@ -11,7 +11,7 @@ Pipeline per run:
        One company breaking never aborts the loop.
     3. Notify Discord (single embed per job, or bulk summary if > 50).
     4. Update per-company stats and emit slug-rot warnings.
-    5. Prune stale state entries (> 90 days).
+    5. Prune state entries not listed in the last 90 days.
     6. Persist seen_jobs.json and company_stats.json.
 
 Environment overrides:
@@ -298,6 +298,7 @@ def run() -> int:
             archive.upsert(enriched)
 
             if state.is_seen(enriched.url):
+                state.touch(enriched.url)
                 continue
             new_jobs.append((enriched, result.is_technical))
             state.mark_seen(enriched.url)

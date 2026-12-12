@@ -1,7 +1,7 @@
 """Historical archive of every job posting we've ever observed.
 
 Distinct from `seen_jobs.json`:
-  - seen_jobs.json: just URL -> first-seen-timestamp, used to dedupe
+  - seen_jobs.json: just URL -> first/last-seen dates, used to dedupe
     Discord notifications.
   - jobs_archive.json: full posting metadata (title, location, dates,
     education tags, etc.). Used to render the README table.

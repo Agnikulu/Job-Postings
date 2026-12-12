@@ -63,7 +63,7 @@ flowchart TB
 4. **US filter** (default on; `ATS_SNIPER_ALL_LOCATIONS=1` disables).
 5. **Archive** all matches into `jobs_archive.json` (drives README; tracks closed roles).
 6. **Discord** only for URLs not in `seen_jobs.json`; mark seen after notify.
-7. **Prune** `seen_jobs.json` entries older than 90 days.
+7. **Prune** `seen_jobs.json` entries whose URL has not been listed for 90 days (still-open roles are never re-notified).
 8. **Regenerate** `README.md`, write `latest_jobs.md`, commit state files.
 
 Per-company failures are isolated (logged + skipped); one broken slug does not abort the run.
@@ -181,7 +181,7 @@ Other `google_careers` entries use `google_company` (DeepMind, Waymo, Isomorphic
 
 | File | Role |
 |------|------|
-| `seen_jobs.json` | URL → first-seen time; Discord only fires on new URLs |
+| `seen_jobs.json` | URL → first-seen time + last date still listed; Discord only fires on new URLs |
 | `jobs_archive.json` | All matched jobs ever seen; `is_closed` when URL disappears from a later scrape |
 | `company_stats.json` | Per-company posting/match counts; **slug-rot** warning if matches drop to zero |
 | `latest_jobs.md` | Human-readable log of the latest Discord batch |
@@ -624,7 +624,7 @@ pytest -q
 
 - **Cron jitter:** GitHub Actions hourly cron is best-effort (often +5–20 min).
 - **Slug rot:** `company_stats.json` warns when a company goes from N matches to 0 with stable posting count.
-- **State size:** `seen_jobs.json` pruned at 90 days; archive grows with open+closed history.
+- **State size:** `seen_jobs.json` pruned after 90 days unlisted; archive grows with open+closed history.
 - **First run:** Cold `seen_jobs.json` can produce 50+ Discord matches → single summary embed with link to `latest_jobs.md`.
 
 ---
