@@ -1,13 +1,9 @@
 # Latest Job Sniper Run
 
-**Run timestamp:** 2026-12-15 04:31 UTC  
-**New matches this run:** 1  
+**Run timestamp:** 2026-12-15 05:27 UTC  
+**New matches this run:** 0  
 **Location filter:** US-only
 
 
-Grouped by company (sorted by match count):
+_No new early-career roles since the last run._
 
-
-## OpenAI - 1 new (1 technical)
-
-- **[TECH]** [Infrastructure Partnership Delivery Lead](https://jobs.ashbyhq.com/openai/176b9de4-a5cf-4655-987c-872da1f5fe57) - *US - Remote*
