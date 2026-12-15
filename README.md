@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 574
-- **All-time tracked:** 1083
+- **Open positions:** 576
+- **All-time tracked:** 1085
 - **Active companies:** 183
-- **Last run (raw / matched):** 48798 postings fetched, 556 passed filters
-- **Last updated:** `2026-12-15 16:27 UTC`
+- **Last run (raw / matched):** 48320 postings fetched, 566 passed filters
+- **Last updated:** `2026-12-15 17:24 UTC`
 
 ## Legend
 
@@ -40,6 +40,8 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| GitHub | Software Engineer I, Managed Identity 🇺🇸 | US Remote | jibe | Early Career | [Apply](https://www.github.careers/careers-home/jobs/9615) | Dec 15, 2026 |
+| AMD | SoC Emulation & Prototyping Engineer 🇺🇸 | US,CA,Home Office_Area1 | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/107445) | Dec 15, 2026 |
 | OpenAI | Infrastructure Partnership Delivery Lead 🇺🇸 | US - Remote | ashby | - | [Apply](https://jobs.ashbyhq.com/openai/176b9de4-a5cf-4655-987c-872da1f5fe57) | Dec 15, 2026 |
 | Robinhood | Android Engineer, Crypto Core Trading 🇺🇸 | Menlo Park, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) | Dec 14, 2026 |
 | Qualcomm | #Software Engineer - Modem 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722548751) | Dec 14, 2026 |
