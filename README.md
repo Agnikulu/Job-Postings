@@ -20,10 +20,10 @@ how to fork, how to add companies, and how filtering works.
 ## Stats
 
 - **Open positions:** 574
-- **All-time tracked:** 1085
+- **All-time tracked:** 1086
 - **Active companies:** 183
-- **Last run (raw / matched):** 50108 postings fetched, 564 passed filters
-- **Last updated:** `2026-12-15 19:21 UTC`
+- **Last run (raw / matched):** 48301 postings fetched, 564 passed filters
+- **Last updated:** `2026-12-15 20:23 UTC`
 
 ## Legend
 
@@ -40,6 +40,7 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| Adobe | 2027 University Graduate - Research Scientist/Engineer 🇺🇸 | San Jose | workday | New Grad | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173593) | Dec 15, 2026 |
 | GitHub | Software Engineer I, Managed Identity 🇺🇸 | US Remote | jibe | Early Career | [Apply](https://www.github.careers/careers-home/jobs/9615) | Dec 15, 2026 |
 | AMD | SoC Emulation & Prototyping Engineer 🇺🇸 | US,CA,Home Office_Area1 | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/107445) | Dec 15, 2026 |
 | OpenAI | Infrastructure Partnership Delivery Lead 🇺🇸 | US - Remote | ashby | - | [Apply](https://jobs.ashbyhq.com/openai/176b9de4-a5cf-4655-987c-872da1f5fe57) | Dec 15, 2026 |
@@ -99,7 +100,6 @@ how to fork, how to add companies, and how filtering works.
 | xAI | AI Tutor, Medicine - Temporary 🇺🇸 | Remote, International | greenhouse | - | [Apply](https://job-boards.greenhouse.io/xai/jobs/5298893007) | Nov 18, 2026 |
 | CrowdStrike | CrowdStrike Platform Resident Consultant 🇺🇸 | USA - Remote, CA | workday | - | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-CA/CrowdStrike-Platform-Resident-Consultant--Onsite--San-Luis-Obispo-_R30953) | Nov 17, 2026 |
 | CrowdStrike | CrowdStrike Platform Resident Consultant (Onsite, Mechanicsburg) 🇺🇸 | USA - Remote, PA | workday | - | [Apply](https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote-PA/CrowdStrike-Platform-Resident-Consultant--Government_R30685) | Nov 17, 2026 |
-| Benchling | Software Engineer, Big Data Infrastructure 🇺🇸 | San Francisco, CA | ashby | - | [Apply](https://jobs.ashbyhq.com/benchling/6183438d-1ff6-4389-aff9-a0128ff3a407) | Nov 17, 2026 |
 | Benchling | Software Engineer, CDC 🇺🇸 | San Francisco, CA | ashby | - | [Apply](https://jobs.ashbyhq.com/benchling/baa78673-4c25-4d61-8888-2eac4c63d8c5) | Nov 17, 2026 |
 | Akuna Capital | Software Engineer - Python, Post Trade 🇺🇸 | Chicago, IL | greenhouse | New Grad | [Apply](https://www.akunacapital.com/careers/job/8359204/?gh_jid=8359204) | Nov 17, 2026 |
 | Roblox | Software Engineer, Communication Safety 🇺🇸 | San Mateo, CA, United States | greenhouse | - | [Apply](https://careers.roblox.com/jobs/8386848?gh_jid=8386848) | Nov 17, 2026 |
@@ -617,7 +617,7 @@ how to fork, how to add companies, and how filtering works.
 
 
 <details>
-<summary><b>Closed positions (511)</b> &mdash; click to expand</summary>
+<summary><b>Closed positions (512)</b> &mdash; click to expand</summary>
 
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
@@ -652,6 +652,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Broadcom~~ | ~~Mainframe Software Engineer 🇺🇸~~ | 2 Locations | workday | - | Closed | Nov 19, 2026 |
 | ~~Snowflake~~ | ~~Software Engineer - Customer Experience Engineering 🇺🇸~~ | US-CA-Menlo Park | ashby | - | Closed | Nov 18, 2026 |
 | ~~Qualcomm~~ | ~~Embedded Systems Software Engineer 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Nov 18, 2026 |
+| ~~Benchling~~ | ~~Software Engineer, Big Data Infrastructure 🇺🇸~~ | San Francisco, CA | ashby | - | Closed | Nov 17, 2026 |
 | ~~Benchling~~ | ~~Software Engineer, CDC 🇺🇸~~ | San Francisco, CA | ashby | - | Closed | Nov 17, 2026 |
 | ~~Google~~ | ~~UX Researcher, Enterprise Platform, Google Ads 🇺🇸~~ | Seattle, WA, USA | google_careers | - | Closed | Nov 17, 2026 |
 | ~~Jump Trading~~ | ~~HPC Systems Engineer 🇺🇸~~ | Chicago | greenhouse | New Grad | Closed | Nov 16, 2026 |
