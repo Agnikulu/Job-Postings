@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 578
-- **All-time tracked:** 1093
+- **Open positions:** 579
+- **All-time tracked:** 1094
 - **Active companies:** 183
-- **Last run (raw / matched):** 48409 postings fetched, 568 passed filters
-- **Last updated:** `2026-12-16 02:27 UTC`
+- **Last run (raw / matched):** 45311 postings fetched, 533 passed filters
+- **Last updated:** `2026-12-16 03:22 UTC`
 
 ## Legend
 
@@ -40,6 +40,7 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| Apple | Modem System Test Engineer - Wireless Technologies and Ecosystems 🇺🇸 | Sunnyvale, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200699942-3956/modem-system-test-engineer-wireless-technologies-and-ecosystems) | Dec 16, 2026 |
 | Shield AI | Junior 3D Graphics Software Engineer - KS 🇺🇸 | Overland Park, KS, US | ashby | - | [Apply](https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a) | Dec 15, 2026 |
 | Roblox | [2027] Frontend Software Engineer, Early Career 🇺🇸 | San Mateo, CA, United States | greenhouse | New Grad | [Apply](https://careers.roblox.com/jobs/8430269?gh_jid=8430269) | Dec 15, 2026 |
 | Roblox | [2027] Security Software Engineer, Early Career 🇺🇸 | San Mateo, CA, United States | greenhouse | Bachelors, New Grad | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | Dec 15, 2026 |
