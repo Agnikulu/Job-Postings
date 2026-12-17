@@ -22,8 +22,8 @@ how to fork, how to add companies, and how filtering works.
 - **Open positions:** 587
 - **All-time tracked:** 1107
 - **Active companies:** 183
-- **Last run (raw / matched):** 48375 postings fetched, 578 passed filters
-- **Last updated:** `2026-12-17 14:25 UTC`
+- **Last run (raw / matched):** 48395 postings fetched, 578 passed filters
+- **Last updated:** `2026-12-17 15:26 UTC`
 
 ## Legend
 
@@ -55,7 +55,7 @@ how to fork, how to add companies, and how filtering works.
 | Roblox | [2027] Security Software Engineer, Early Career 🇺🇸 | San Mateo, CA, United States | greenhouse | Bachelors, New Grad | [Apply](https://careers.roblox.com/jobs/8431693?gh_jid=8431693) | Dec 15, 2026 |
 | Roblox | [2027] Engine Software Engineer, Early Career 🇺🇸 | San Mateo, CA, United States | greenhouse | New Grad | [Apply](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | Dec 15, 2026 |
 | Roblox | [2027] Machine Learning Engineer, Early Career 🇺🇸 | San Mateo, CA, United States | greenhouse | New Grad | [Apply](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Dec 15, 2026 |
-| Rubrik | Legal AI Extern, Winter 2027 🇺🇸 | Palo Alto, CA | greenhouse | - | [Apply](https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767) | Dec 15, 2026 |
+| Rubrik | Legal AI Extern, Spring 2027 🇺🇸 | Remote or Hybrid (Palo Alto, New York) | greenhouse | - | [Apply](https://www.rubrik.com/company/careers/departments/job.8473767?gh_jid=8473767) | Dec 15, 2026 |
 | AMD | Systems Design Engineer 🇺🇸 | US,TX,Austin | jibe | New Grad | [Apply](https://careers.amd.com/careers-home/jobs/110547) | Dec 15, 2026 |
 | GitHub | Software Engineer I, Managed Identity 🇺🇸 | US Remote | jibe | Early Career | [Apply](https://www.github.careers/careers-home/jobs/9615) | Dec 15, 2026 |
 | AMD | SoC Emulation & Prototyping Engineer 🇺🇸 | US,CA,Home Office_Area1 | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/107445) | Dec 15, 2026 |
