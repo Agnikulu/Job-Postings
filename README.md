@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 581
-- **All-time tracked:** 1112
+- **Open positions:** 582
+- **All-time tracked:** 1113
 - **Active companies:** 183
-- **Last run (raw / matched):** 46122 postings fetched, 550 passed filters
-- **Last updated:** `2026-12-18 21:22 UTC`
+- **Last run (raw / matched):** 47046 postings fetched, 550 passed filters
+- **Last updated:** `2026-12-18 22:19 UTC`
 
 ## Legend
 
@@ -40,6 +40,7 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| Qualcomm | Digital Hardware Engineer 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722815968) | Dec 18, 2026 |
 | Roblox | Software Engineer, Continuous Integration 🇺🇸 | San Mateo, CA, United States | greenhouse | - | [Apply](https://careers.roblox.com/jobs/8448356?gh_jid=8448356) | Dec 18, 2026 |
 | Roblox | Software Engineer, Account Authentication 🇺🇸 | San Mateo, CA, United States | greenhouse | - | [Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) | Dec 18, 2026 |
 | Nvidia | Research Scientist, Optics and Photonics - PhD New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | PhD, New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1) | Dec 18, 2026 |
