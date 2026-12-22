@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 586
-- **All-time tracked:** 1122
+- **Open positions:** 588
+- **All-time tracked:** 1124
 - **Active companies:** 183
-- **Last run (raw / matched):** 45911 postings fetched, 556 passed filters
-- **Last updated:** `2026-12-22 22:20 UTC`
+- **Last run (raw / matched):** 45911 postings fetched, 558 passed filters
+- **Last updated:** `2026-12-22 23:18 UTC`
 
 ## Legend
 
@@ -40,6 +40,8 @@ how to fork, how to add companies, and how filtering works.
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
 |---------|------|----------|--------|-----------|-------|-------------|
+| Nvidia | Software Engineer, Full Stack - New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) | Dec 22, 2026 |
+| Mercor | Data Partnerships Associate 🇺🇸 | San Francisco | ashby | - | [Apply](https://jobs.ashbyhq.com/mercor/63c60be0-6b52-4037-910f-dae8d21aa41d) | Dec 22, 2026 |
 | Qualcomm | Associate Data Scientist_Supply Chain Analytics & AI 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722813261) | Dec 22, 2026 |
 | Nvidia | System Software Engineer - New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573) | Dec 21, 2026 |
 | Akuna Capital | Quantitative Researcher - Strategy Research, Options Trading 🇺🇸 | Chicago, IL | greenhouse | New Grad | [Apply](https://www.akunacapital.com/careers/job/8473866/?gh_jid=8473866) | Dec 21, 2026 |
