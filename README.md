@@ -22,8 +22,8 @@ how to fork, how to add companies, and how filtering works.
 - **Open positions:** 584
 - **All-time tracked:** 1125
 - **Active companies:** 183
-- **Last run (raw / matched):** 43777 postings fetched, 512 passed filters
-- **Last updated:** `2026-12-23 19:19 UTC`
+- **Last run (raw / matched):** 41621 postings fetched, 504 passed filters
+- **Last updated:** `2026-12-23 20:20 UTC`
 
 ## Legend
 
