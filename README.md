@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 588
+- **Open positions:** 587
 - **All-time tracked:** 1124
 - **Active companies:** 183
-- **Last run (raw / matched):** 45911 postings fetched, 558 passed filters
-- **Last updated:** `2026-12-22 23:18 UTC`
+- **Last run (raw / matched):** 45915 postings fetched, 558 passed filters
+- **Last updated:** `2026-12-23 00:37 UTC`
 
 ## Legend
 
@@ -61,7 +61,6 @@ how to fork, how to add companies, and how filtering works.
 | Apple | AIML Resident - Cellular Software AIML 🇺🇸 | Sunnyvale, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200700440-3956/aiml-resident-cellular-software-aiml) | Dec 16, 2026 |
 | Nvidia | Research Scientist, Robotics Research -  PhD New College Grad 2027 🇺🇸 | US, WA, Seattle | workday | PhD, New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Seattle/Research-Scientist--Robotics-Research----PhD-New-College-Grad-2027_JR2031792) | Dec 16, 2026 |
 | Apple | AIML Resident - Human Centered Machine Learning 🇺🇸 | Pittsburgh, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200700397-2926/aiml-resident-human-centered-machine-learning) | Dec 16, 2026 |
-| Qualcomm | Modem Systems Engineer 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722224401) | Dec 16, 2026 |
 | Apple | Modem System Test Engineer - Wireless Technologies and Ecosystems 🇺🇸 | Sunnyvale, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200699942-3956/modem-system-test-engineer-wireless-technologies-and-ecosystems) | Dec 16, 2026 |
 | Nvidia | Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | PhD, New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1) | Dec 15, 2026 |
 | Shield AI | Junior 3D Graphics Software Engineer - KS 🇺🇸 | Overland Park, KS, US | ashby | - | [Apply](https://jobs.ashbyhq.com/shield/bc09cfab-c16d-4996-9a75-f61a509f077a) | Dec 15, 2026 |
@@ -631,7 +630,7 @@ how to fork, how to add companies, and how filtering works.
 
 
 <details>
-<summary><b>Closed positions (536)</b> &mdash; click to expand</summary>
+<summary><b>Closed positions (537)</b> &mdash; click to expand</summary>
 
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
@@ -639,6 +638,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Zillow~~ | ~~Industry Data Support Consultant 🇺🇸~~ | Remote-USA | workday | - | Closed | Dec 22, 2026 |
 | ~~Nvidia~~ | ~~Developer Technology Engineer, AI - New College Grad 2026 🇺🇸~~ | 6 Locations | workday | New Grad | Closed | Dec 17, 2026 |
 | ~~Nvidia~~ | ~~Research Scientist, LLM and Foundation Model - PhD New College Grad 2027 🇺🇸~~ | 2 Locations | workday | PhD, New Grad | Closed | Dec 16, 2026 |
+| ~~Qualcomm~~ | ~~Modem Systems Engineer 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Dec 16, 2026 |
 | ~~Adobe~~ | ~~2027 University Graduate - Research Scientist/Engineer 🇺🇸~~ | San Jose | workday | New Grad | Closed | Dec 15, 2026 |
 | ~~GitHub~~ | ~~Software Engineer I, Managed Identity 🇺🇸~~ | US Remote | jibe | Early Career | Closed | Dec 15, 2026 |
 | ~~Adobe~~ | ~~Software Development Engineer - 2027 University Graduate 🇺🇸~~ | Seattle | workday | New Grad | Closed | Dec 14, 2026 |
