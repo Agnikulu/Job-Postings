@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 584
+- **Open positions:** 582
 - **All-time tracked:** 1125
 - **Active companies:** 183
-- **Last run (raw / matched):** 44684 postings fetched, 552 passed filters
-- **Last updated:** `2026-12-25 03:22 UTC`
+- **Last run (raw / matched):** 45232 postings fetched, 550 passed filters
+- **Last updated:** `2026-12-25 04:25 UTC`
 
 ## Legend
 
@@ -81,7 +81,6 @@ how to fork, how to add companies, and how filtering works.
 | Apple | AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software 🇺🇸 | Sunnyvale, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200698930-3956/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software) | Dec 10, 2026 |
 | Qualcomm | Associate Data Scientist 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722543799) | Dec 10, 2026 |
 | Robinhood | Software Engineer 🇺🇸 | Menlo Park, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139) | Dec 09, 2026 |
-| Nvidia | Deep Learning Computer Architect - New College Grad 2027 🇺🇸 | 2 Locations | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Computer-Architect---New-College-Grad-2027_JR2030918) | Dec 09, 2026 |
 | CoreWeave | Software Engineer, Infrastructure Execute 🇺🇸 | New York, NY / San Francisco, CA / Bellevue, WA | greenhouse | - | [Apply](https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006) | Dec 09, 2026 |
 | Apple | Software Engineer - Core OS Telemetry, CoreOS 🇺🇸 | San Diego, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200664148-3543/software-engineer-core-os-telemetry-coreos) | Dec 08, 2026 |
 | Pure Storage | Software Engineer, Hyperscale CI and Testfleet Support 🇺🇸 | Santa Clara, California | greenhouse | - | [Apply](https://job-boards.greenhouse.io/purestorage/jobs/8442717) | Dec 07, 2026 |
@@ -237,7 +236,6 @@ how to fork, how to add companies, and how filtering works.
 | SpaceX | New Graduate Engineer, Software (Starfall) 🇺🇸 | Hawthorne, CA | greenhouse | New Grad | [Apply](https://boards.greenhouse.io/spacex/jobs/8854394002?gh_jid=8854394002) | Sep 28, 2026 |
 | SpaceX | Embedded Software Engineer, RF Payloads (Starshield) 🇺🇸 | Hawthorne, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8853324002?gh_jid=8853324002) | Sep 28, 2026 |
 | Nvidia | ASIC Design Engineer - New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/ASIC-Design-Engineer---New-College-Grad-2027_JR2026277) | Sep 28, 2026 |
-| Nvidia | ASIC Verification Engineer - New College Grad 2027 🇺🇸 | 2 Locations | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Austin/ASIC-Verification-Engineer---New-College-Grad-2027_JR2026343) | Sep 28, 2026 |
 | SpaceX | Full Stack Software Engineer, Launch Software 🇺🇸 | Cape Canaveral, FL | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8849598002?gh_jid=8849598002) | Sep 27, 2026 |
 | SpaceX | Software Engineer, Manufacturing Infrastructure 🇺🇸 | Starbase, TX | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8848613002?gh_jid=8848613002) | Sep 26, 2026 |
 | SpaceX | Full Stack Software Engineer, Manufacturing Systems 🇺🇸 | Starbase, TX | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8848609002?gh_jid=8848609002) | Sep 26, 2026 |
@@ -627,7 +625,7 @@ how to fork, how to add companies, and how filtering works.
 
 
 <details>
-<summary><b>Closed positions (541)</b> &mdash; click to expand</summary>
+<summary><b>Closed positions (543)</b> &mdash; click to expand</summary>
 
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
@@ -644,6 +642,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Adobe~~ | ~~Software Development Engineer - 2027 University Graduate 🇺🇸~~ | Seattle | workday | New Grad | Closed | Dec 14, 2026 |
 | ~~Qualcomm~~ | ~~ML Engineer 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Dec 11, 2026 |
 | ~~Qualcomm~~ | ~~IPS Hardware Support Engineering Technician 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Dec 10, 2026 |
+| ~~Nvidia~~ | ~~Deep Learning Computer Architect - New College Grad 2027 🇺🇸~~ | 2 Locations | workday | New Grad | Closed | Dec 09, 2026 |
 | ~~Qualcomm~~ | ~~Machine Learning, Engineer – Model Optimization & Quantization 🇺🇸~~ | Santa Clara, CA, US | eightfold_pcsx | - | Closed | Dec 09, 2026 |
 | ~~Cerebras~~ | ~~Power Validation Engineer New Grad 🇺🇸~~ | Sunnyvale, CA | ashby | New Grad | Closed | Dec 09, 2026 |
 | ~~Intuit~~ | ~~Software Engineer 1, Distributed Tracing Platform 🇺🇸~~ | San Diego, California | radancy | Early Career | Closed | Dec 08, 2026 |
@@ -879,6 +878,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Qualcomm~~ | ~~Modem Integration & Test Engineer 🇺🇸~~ | San Diego, CA | linkedin | - | Closed | Sep 28, 2026 |
 | ~~Anduril~~ | ~~Data Analyst, Quality 🇺🇸~~ | Ashville, Ohio, United States | greenhouse | - | Closed | Sep 28, 2026 |
 | ~~DoorDash~~ | ~~Software Engineer, Full Stack - Experimentation Platform 🇺🇸~~ | San Francisco, CA<br>Sunnyvale, CA<br>Seattle, WA<br>New York, NY<br>Los Angeles, CA | greenhouse | - | Closed | Sep 28, 2026 |
+| ~~Nvidia~~ | ~~ASIC Verification Engineer - New College Grad 2027 🇺🇸~~ | 2 Locations | workday | New Grad | Closed | Sep 28, 2026 |
 | ~~Nvidia~~ | ~~ASIC Verification Engineer, Memory Management - New College Grad 2027 🇺🇸~~ | 3 Locations | workday | New Grad | Closed | Sep 28, 2026 |
 | ~~CrowdStrike~~ | ~~CrowdStrike Platform Associate Resident Consultant (Remote) 🇺🇸~~ | USA - Remote | workday | - | Closed | Sep 28, 2026 |
 | ~~CrowdStrike~~ | ~~CrowdStrike Platform Resident Consultant (Remote) 🇺🇸~~ | USA - Remote | workday | - | Closed | Sep 28, 2026 |
