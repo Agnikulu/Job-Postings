@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 581
+- **Open positions:** 582
 - **All-time tracked:** 1125
 - **Active companies:** 183
-- **Last run (raw / matched):** 42368 postings fetched, 515 passed filters
-- **Last updated:** `2026-12-27 02:22 UTC`
+- **Last run (raw / matched):** 45425 postings fetched, 551 passed filters
+- **Last updated:** `2026-12-27 03:24 UTC`
 
 ## Legend
 
@@ -144,6 +144,7 @@ how to fork, how to add companies, and how filtering works.
 | OpenAI | Partner Applied AI Engineer, Oracle and Cloud ISV 🇺🇸 | San Francisco | ashby | - | [Apply](https://jobs.ashbyhq.com/openai/edfaa3d2-3434-4e51-af74-3945d63ad871) | Nov 11, 2026 |
 | Shield AI | Perception Engineer - Multimodal & Embodied AI (R6022) 🇺🇸 | San Diego, CA, US | ashby | - | [Apply](https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b) | Nov 10, 2026 |
 | Qualcomm | Engineer, Automotive Reliability 🇺🇸 | San Diego, CA, US | eightfold_pcsx | Masters | [Apply](https://careers.qualcomm.com/careers/job/446722062471) | Nov 10, 2026 |
+| Nvidia | Research Scientist, AI and Systems Security - PhD New College Grad 2026 🇺🇸 | 2 Locations | workday | PhD, New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-MA-Westford/Research-Scientist--AI-and-Systems-Security---PhD-New-College-Grad-2026_JR2025894) | Nov 06, 2026 |
 | AMD | Fellow, Agentic AI Software 🇺🇸 | US,TX,Austin | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/96895) | Nov 06, 2026 |
 | StubHub | Software Engineer I (New Grad) - Consumer Experience 🇺🇸 | New York, New York, United States | greenhouse | New Grad | [Apply](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101) | Nov 05, 2026 |
 | Shield AI | Staff Autonomy Engineer- Behavior and Motion Planning (R6007) 🇺🇸 | San Diego, CA, US | ashby | - | [Apply](https://jobs.ashbyhq.com/shield/f3b10e8f-51b7-42e6-94d1-075934eeb716) | Nov 05, 2026 |
@@ -624,7 +625,7 @@ how to fork, how to add companies, and how filtering works.
 
 
 <details>
-<summary><b>Closed positions (544)</b> &mdash; click to expand</summary>
+<summary><b>Closed positions (543)</b> &mdash; click to expand</summary>
 
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
@@ -705,7 +706,6 @@ how to fork, how to add companies, and how filtering works.
 | ~~Shield AI~~ | ~~Software Engineer I - Internal Tools (New Grad) - R6052 🇺🇸~~ | Seattle, WA, US | ashby | New Grad | Closed | Nov 07, 2026 |
 | ~~Harvey~~ | ~~Associate Legal Engineer 🇺🇸~~ | New York | ashby | - | Closed | Nov 07, 2026 |
 | ~~Harvey~~ | ~~Associate Legal Engineer 🇺🇸~~ | San Francisco | ashby | - | Closed | Nov 07, 2026 |
-| ~~Nvidia~~ | ~~Research Scientist, AI and Systems Security - PhD New College Grad 2026 🇺🇸~~ | 2 Locations | workday | PhD, New Grad | Closed | Nov 06, 2026 |
 | ~~Netflix~~ | ~~Software Engineer in Test 5 - Android Player 🇺🇸~~ | Los Gatos,California,United States of America | eightfold | - | Closed | Nov 06, 2026 |
 | ~~AMD~~ | ~~Silicon Design Engineer 🇺🇸~~ | US,TX,Austin | jibe | - | Closed | Nov 06, 2026 |
 | ~~AMD~~ | ~~Silicon Design Engineer 🇺🇸~~ | US,CA,San Jose | jibe | - | Closed | Nov 06, 2026 |
