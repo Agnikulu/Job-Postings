@@ -19,11 +19,11 @@ how to fork, how to add companies, and how filtering works.
 
 ## Stats
 
-- **Open positions:** 586
+- **Open positions:** 585
 - **All-time tracked:** 1129
 - **Active companies:** 183
-- **Last run (raw / matched):** 46563 postings fetched, 557 passed filters
-- **Last updated:** `2026-12-29 11:21 UTC`
+- **Last run (raw / matched):** 47011 postings fetched, 555 passed filters
+- **Last updated:** `2026-12-29 12:26 UTC`
 
 ## Legend
 
@@ -54,7 +54,7 @@ how to fork, how to add companies, and how filtering works.
 | Roblox | Software Engineer, Account Authentication 🇺🇸 | San Mateo, CA, United States | greenhouse | - | [Apply](https://careers.roblox.com/jobs/8469704?gh_jid=8469704) | Dec 18, 2026 |
 | Nvidia | Research Scientist, Optics and Photonics - PhD New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | PhD, New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Optics-and-Photonics---PhD-New-College-Grad-2027_JR2032157-1) | Dec 18, 2026 |
 | 1X Technologies | Test Engineer 🇺🇸 | San Carlos, CA | ashby | - | [Apply](https://jobs.ashbyhq.com/1x/1932c050-c00f-434a-85a4-3076ec613ac4) | Dec 18, 2026 |
-| Nvidia | Research Scientist, LLM and Foundation Model - PhD New College Grad 2027 🇺🇸 | 2 Locations | workday | PhD, New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--LLM-and-Foundation-Model---PhD-New-College-Grad-2027_JR2031505) | Dec 16, 2026 |
+| Nvidia | Developer Technology Engineer, AI - New College Grad 2026 🇺🇸 | 6 Locations | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--AI---New-College-Grad-2026_JR2014130-1) | Dec 17, 2026 |
 | Microsoft | Technical Support Engineering 🇺🇸 | Charlotte, NC, US / Irving, TX, US / Fargo, ND, US | microsoft | - | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557138282) | Dec 16, 2026 |
 | Apple | AIML Resident - Machine Learning Research 🇺🇸 | San Francisco, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200700410-3577/aiml-resident-machine-learning-research) | Dec 16, 2026 |
 | Apple | AIML Resident - Proactive AI 🇺🇸 | Cupertino, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200700423-0836/aiml-resident-proactive-ai) | Dec 16, 2026 |
@@ -199,6 +199,7 @@ how to fork, how to add companies, and how filtering works.
 | SpaceX | AI Security Software Engineer (Starshield) 🇺🇸 | Washington, DC | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8880570002?gh_jid=8880570002) | Oct 08, 2026 |
 | Roblox | [2027] Senior Machine Learning Engineer - PhD Early Career 🇺🇸 | San Mateo, CA, United States | greenhouse | PhD Student, New Grad | [Apply](https://careers.roblox.com/jobs/8242623?gh_jid=8242623) | Oct 08, 2026 |
 | Anduril | Project Engineer, AD&S 🇺🇸 | Costa Mesa, California, United States | greenhouse | - | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5261162007?gh_jid=5261162007) | Oct 08, 2026 |
+| Qualcomm | Next Gen, High-Speed, Memory and Cache Controller Design Engineer 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446721410827) | Oct 07, 2026 |
 | Qualcomm | Next-Gen System Cache ASIC Digital Design Engineer 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446721413542) | Oct 07, 2026 |
 | Apple | Core OS Software Engineer - USB4/Thunderbolt 🇺🇸 | Cupertino, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200687151-0836/core-os-software-engineer-usb4-thunderbolt) | Oct 07, 2026 |
 | Snorkel AI | Research Fellow 🇺🇸 | New York City, NY (Hybrid)<br>San Francisco, CA (Hybrid)<br>United States (Remote) | greenhouse | - | [Apply](https://job-boards.greenhouse.io/snorkelai/jobs/6175199004?gh_jid=6175199004) | Oct 06, 2026 |
@@ -286,7 +287,6 @@ how to fork, how to add companies, and how filtering works.
 | Palo Alto Networks | Software Engineer 🇺🇸 | Office - USA - CA - Headquarters | workday | - | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-011515) | Sep 14, 2026 |
 | Palo Alto Networks | Software Engineer 🇺🇸 | Office - USA - CA - Headquarters | workday | - | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-013389) | Sep 14, 2026 |
 | Palo Alto Networks | Software Engineer 🇺🇸 | Office - USA - CA - Headquarters | workday | - | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-013397) | Sep 14, 2026 |
-| Palo Alto Networks | Software Engineer 🇺🇸 | Office - USA - CA - Headquarters | workday | - | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---CA---Headquarters/Software-Engineer_JR-013401) | Sep 14, 2026 |
 | Palo Alto Networks | Associate Systems Engineer 🇺🇸 | Office - USA - TX | workday | - | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---TX/Associate-Systems-Engineer_JR-011810) | Sep 14, 2026 |
 | Palo Alto Networks | Associate Systems Engineer 🇺🇸 | Office - USA - TX | workday | - | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---TX/Associate-Systems-Engineer_JR-011817) | Sep 14, 2026 |
 | Palo Alto Networks | Associate Systems Engineer 🇺🇸 | Office - USA - TX | workday | - | [Apply](https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---USA---TX/Associate-Systems-Engineer_JR-011823) | Sep 14, 2026 |
@@ -375,7 +375,6 @@ how to fork, how to add companies, and how filtering works.
 | SpaceX | Embedded Software Engineer, OS/Platform  (Starlink) 🇺🇸 | Redmond, WA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8752935002?gh_jid=8752935002) | Aug 27, 2026 |
 | SpaceX | Software Engineer, Flight Software (Starlink) 🇺🇸 | Redmond, WA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8752581002?gh_jid=8752581002) | Aug 26, 2026 |
 | SpaceX | Software Engineer, Embedded Software (Starlink) 🇺🇸 | Redmond, WA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8752598002?gh_jid=8752598002) | Aug 26, 2026 |
-| Broadcom | ASIC Verification Engineer 🇺🇸 | 2 Locations | workday | New Grad | [Apply](https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career/job/USA-CA-Irvine-Alton-Parkway-Bldg-2/ASIC-Verification-Engineer_R026559) | Aug 26, 2026 |
 | Anduril | Agentic AI Engineer, Automation 🇺🇸 | Costa Mesa, California, United States | greenhouse | - | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5219383007?gh_jid=5219383007) | Aug 26, 2026 |
 | Shield AI | Software Engineer I, Hardware Test - 6647 🇺🇸 | Seattle, WA, US | ashby | Early Career | [Apply](https://jobs.ashbyhq.com/shield/f4f24ca8-3345-4078-bdfb-f4da4dbd30cc) | Aug 25, 2026 |
 | SpaceX | Full Stack Software Engineer, Data Platform (Starlink) 🇺🇸 | Redmond, WA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8746439002?gh_jid=8746439002) | Aug 25, 2026 |
@@ -629,7 +628,7 @@ how to fork, how to add companies, and how filtering works.
 
 
 <details>
-<summary><b>Closed positions (543)</b> &mdash; click to expand</summary>
+<summary><b>Closed positions (544)</b> &mdash; click to expand</summary>
 
 
 | Company | Role | Location | Source | Education | Apply | Date Posted |
@@ -639,8 +638,8 @@ how to fork, how to add companies, and how filtering works.
 | ~~Zillow~~ | ~~Industry Data Support Consultant 🇺🇸~~ | Remote-USA | workday | - | Closed | Dec 22, 2026 |
 | ~~Nvidia~~ | ~~System Software Engineer - New College Grad 2027 🇺🇸~~ | US, CA, Santa Clara | workday | New Grad | Closed | Dec 21, 2026 |
 | ~~Qualcomm~~ | ~~#Digital Hardware Engineer 🇺🇸~~ | Boulder, CO, US | eightfold_pcsx | - | Closed | Dec 18, 2026 |
-| ~~Nvidia~~ | ~~Developer Technology Engineer, AI - New College Grad 2026 🇺🇸~~ | 6 Locations | workday | New Grad | Closed | Dec 17, 2026 |
 | ~~Nvidia~~ | ~~Software Verification Engineer - New College Grad 2027 🇺🇸~~ | US, MA, Westford | workday | New Grad | Closed | Dec 17, 2026 |
+| ~~Nvidia~~ | ~~Research Scientist, LLM and Foundation Model - PhD New College Grad 2027 🇺🇸~~ | 2 Locations | workday | PhD, New Grad | Closed | Dec 16, 2026 |
 | ~~Adobe~~ | ~~2027 University Graduate - Research Scientist 🇺🇸~~ | San Jose | workday | New Grad | Closed | Dec 16, 2026 |
 | ~~Qualcomm~~ | ~~Modem Systems Engineer 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Dec 16, 2026 |
 | ~~Adobe~~ | ~~2027 University Graduate - Research Scientist/Engineer 🇺🇸~~ | San Jose | workday | New Grad | Closed | Dec 15, 2026 |
@@ -829,7 +828,6 @@ how to fork, how to add companies, and how filtering works.
 | ~~Intuit~~ | ~~OpenSource MTV - AI & Platform Engineering Developer Meetup - Fall 2026 🇺🇸~~ | Mountain View, CA | linkedin | - | Closed | Oct 08, 2026 |
 | ~~Google~~ | ~~Security Engineer, Platforms and Devices 🇺🇸~~ | Mountain View, CA, USA | google_careers | - | Closed | Oct 08, 2026 |
 | ~~Apple~~ | ~~Test Engineer - Product Operations Graduate Programme 🇺🇸~~ | Various Locations within San Francisco Bay Area | apple | - | Closed | Oct 08, 2026 |
-| ~~Qualcomm~~ | ~~Next Gen, High-Speed, Memory and Cache Controller Design Engineer 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Oct 07, 2026 |
 | ~~Apple~~ | ~~Software Engineer, Siri User Experiences 🇺🇸~~ | Cupertino, United States of America | apple | - | Closed | Oct 07, 2026 |
 | ~~Zillow~~ | ~~Applied Scientist 🇺🇸~~ | Remote-USA | workday | - | Closed | Oct 07, 2026 |
 | ~~Nvidia~~ | ~~Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2026 🇺🇸~~ | US, CA, Santa Clara | workday | PhD, New Grad | Closed | Oct 07, 2026 |
@@ -951,6 +949,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Qualcomm~~ | ~~Machine Learning Engineer 🇺🇸~~ | San Diego, CA | linkedin | - | Closed | Sep 15, 2026 |
 | ~~Cerebras~~ | ~~Software Engineer, Kernel Reliability 🇺🇸~~ | Sunnyvale, CA | ashby | - | Closed | Sep 15, 2026 |
 | ~~Atlassian~~ | ~~Software Engineer, 2027 Graduate U.S. 🇺🇸~~ | Seattle, WA | linkedin | - | Closed | Sep 15, 2026 |
+| ~~Palo Alto Networks~~ | ~~Software Engineer 🇺🇸~~ | Office - USA - CA - Headquarters | workday | - | Closed | Sep 14, 2026 |
 | ~~Nvidia~~ | ~~Research Scientist, AI Accelerator Design and VLSI - New College Grad 2026 🇺🇸~~ | US, CA, Santa Clara | workday | New Grad | Closed | Sep 14, 2026 |
 | ~~Nvidia~~ | ~~Research Scientist, AI for Graphics and Gaming - New College Grad 2026 🇺🇸~~ | US, CA, Santa Clara | workday | New Grad | Closed | Sep 14, 2026 |
 | ~~Nvidia~~ | ~~Research Scientist, ML Systems - PhD New College Grad 2026 🇺🇸~~ | 4 Locations | workday | PhD, New Grad | Closed | Sep 14, 2026 |
@@ -1040,6 +1039,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Warp~~ | ~~GTM Engineer – Revenue Systems 🇺🇸~~ | New York | ashby | - | Closed | Aug 27, 2026 |
 | ~~Qualcomm~~ | ~~Video DV Engineer 🇺🇸~~ | San Diego, CA | linkedin | - | Closed | Aug 27, 2026 |
 | ~~Roblox~~ | ~~Software Engineer, Creator 🇺🇸~~ | San Mateo, CA, United States | greenhouse | - | Closed | Aug 26, 2026 |
+| ~~Broadcom~~ | ~~ASIC Verification Engineer 🇺🇸~~ | 2 Locations | workday | New Grad | Closed | Aug 26, 2026 |
 | ~~Voleon~~ | ~~Software Engineer - University Hire 2027 🇺🇸~~ | Berkeley, CA | ashby | New Grad | Closed | Aug 25, 2026 |
 | ~~CrowdStrike~~ | ~~Associate Security Engineer (Remote) 🇺🇸~~ | USA - Remote, TX | workday | - | Closed | Aug 25, 2026 |
 | ~~Applied Intuition~~ | ~~Build & Release Engineer - New Grad (2027) 🇺🇸~~ | Sunnyvale | ashby | New Grad | Closed | Aug 25, 2026 |
