@@ -22,8 +22,8 @@ how to fork, how to add companies, and how filtering works.
 - **Open positions:** 583
 - **All-time tracked:** 1129
 - **Active companies:** 183
-- **Last run (raw / matched):** 45014 postings fetched, 552 passed filters
-- **Last updated:** `2026-12-30 09:22 UTC`
+- **Last run (raw / matched):** 44110 postings fetched, 544 passed filters
+- **Last updated:** `2026-12-30 10:19 UTC`
 
 ## Legend
 
@@ -46,7 +46,6 @@ how to fork, how to add companies, and how filtering works.
 | Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) 🇺🇸 | New York City, New York<br>San Francisco, California | greenhouse | PhD, New Grad | [Apply](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | Dec 23, 2026 |
 | Mercor | Data Partnerships Associate 🇺🇸 | San Francisco | ashby | - | [Apply](https://jobs.ashbyhq.com/mercor/63c60be0-6b52-4037-910f-dae8d21aa41d) | Dec 22, 2026 |
 | Qualcomm | Associate Data Scientist_Supply Chain Analytics & AI 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722813261) | Dec 22, 2026 |
-| Zillow | Industry Data Support Consultant 🇺🇸 | Remote-USA | workday | - | [Apply](https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Industry-Data-Support-Consultant_P752352-1) | Dec 22, 2026 |
 | Akuna Capital | Quantitative Researcher - Strategy Research, Options Trading 🇺🇸 | Chicago, IL | greenhouse | New Grad | [Apply](https://www.akunacapital.com/careers/job/8473866/?gh_jid=8473866) | Dec 21, 2026 |
 | 1X Technologies | Mechanical Research Engineer 🇺🇸 | San Carlos, CA | ashby | - | [Apply](https://jobs.ashbyhq.com/1x/d809e53f-1687-4fa3-9b43-f5afddd64ff3) | Dec 19, 2026 |
 | Benchling | Software Engineer, Data Platform 🇺🇸 | San Francisco, CA | ashby | - | [Apply](https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005) | Dec 18, 2026 |
@@ -75,11 +74,13 @@ how to fork, how to add companies, and how filtering works.
 | Robinhood | Data Scientist Product, Corporate Strategy 🇺🇸 | Menlo Park, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477149?t=gh_src=&gh_jid=8477149) | Dec 14, 2026 |
 | Robinhood | Android Engineer, Crypto Core Trading 🇺🇸 | Menlo Park, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&gh_jid=8477674) | Dec 14, 2026 |
 | Qualcomm | #Software Engineer - Modem 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722548751) | Dec 14, 2026 |
+| Qualcomm | #Engineer - Modem Technologies 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722650952) | Dec 14, 2026 |
 | Roblox | Software Engineer, Identity and Access Management 🇺🇸 | San Mateo, CA, United States | greenhouse | - | [Apply](https://careers.roblox.com/jobs/8402973?gh_jid=8402973) | Dec 11, 2026 |
 | Nvidia | Research Scientist, Advanced Packaging - PhD New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | PhD, New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378) | Dec 10, 2026 |
 | Roblox | [2027] Data Scientist - PhD Early Career - Economy 🇺🇸 | San Mateo, CA, United States | greenhouse | PhD Student, New Grad | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | Dec 10, 2026 |
 | Marvell | Digital IC Design Engineer - Early Career 🇺🇸 | Westborough, MA | workday | New Grad | [Apply](https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Westborough-MA/Digital-IC-Design-Engineer---Early-Career_2605497) | Dec 10, 2026 |
 | Apple | AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software 🇺🇸 | Sunnyvale, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200698930-3956/ar-vr-applications-engineer-visionos-spatial-media-vision-products-software) | Dec 10, 2026 |
+| Qualcomm | Associate Data Scientist 🇺🇸 | San Diego, CA, US | eightfold_pcsx | - | [Apply](https://careers.qualcomm.com/careers/job/446722543799) | Dec 10, 2026 |
 | Robinhood | Software Engineer 🇺🇸 | Menlo Park, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/robinhood/jobs/8469139?t=gh_src=&gh_jid=8469139) | Dec 09, 2026 |
 | CoreWeave | Software Engineer, Infrastructure Execute 🇺🇸 | New York, NY / San Francisco, CA / Bellevue, WA | greenhouse | - | [Apply](https://coreweave.com/careers/job?4734118006&board=coreweave&gh_jid=4734118006) | Dec 09, 2026 |
 | Apple | Software Engineer - Core OS Telemetry, CoreOS 🇺🇸 | San Diego, United States of America | apple | - | [Apply](https://jobs.apple.com/en-us/details/200664148-3543/software-engineer-core-os-telemetry-coreos) | Dec 08, 2026 |
@@ -95,7 +96,6 @@ how to fork, how to add companies, and how filtering works.
 | Affirm | Software Engineer I, Backend 🇺🇸 | Remote US | greenhouse | Early Career | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8222697003) | Dec 04, 2026 |
 | AMD | Software Development Engineer 🇺🇸 | GB,Cambridge | jibe | New Grad | [Apply](https://careers.amd.com/careers-home/jobs/97327) | Dec 04, 2026 |
 | Google DeepMind | Software Engineer, Monetization Engineering, DeepMind 🇺🇸 | Mountain View, CA, USA / New York, NY, USA | google_careers | - | [Apply](https://www.google.com/about/careers/applications/jobs/results/140817599481946822) | Dec 04, 2026 |
-| Nvidia | AI and Quant DevTech Engineer - New College Grad 2027 🇺🇸 | 3 Locations | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineer---New-College-Grad-2027_JR2030894) | Dec 03, 2026 |
 | Nvidia | Developer Technology Compute Engineer, Compression and Data Processing– New College Grad 2027 🇺🇸 | US, CA, Santa Clara | workday | New Grad | [Apply](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Engineer--Compute-Compression-and-Data-Processing---New-College-Grad-2027_JR2030999) | Dec 03, 2026 |
 | Qualcomm | Engineer,  Reliability 🇺🇸 | San Diego, CA, US | eightfold_pcsx | Masters | [Apply](https://careers.qualcomm.com/careers/job/446722315862) | Dec 03, 2026 |
 | AMD | Fellow, Software Development Engineering 🇺🇸 | US,CA,Santa Clara | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/103914) | Dec 03, 2026 |
@@ -144,6 +144,7 @@ how to fork, how to add companies, and how filtering works.
 | AMD | Fellow, AI-Native Networking Silicon Systems 🇺🇸 | US,CA,Santa Clara | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/96890) | Nov 11, 2026 |
 | OpenAI | Partner Applied AI Engineer, Oracle and Cloud ISV 🇺🇸 | San Francisco | ashby | - | [Apply](https://jobs.ashbyhq.com/openai/edfaa3d2-3434-4e51-af74-3945d63ad871) | Nov 11, 2026 |
 | Shield AI | Perception Engineer - Multimodal & Embodied AI (R6022) 🇺🇸 | San Diego, CA, US | ashby | - | [Apply](https://jobs.ashbyhq.com/shield/99726ac8-75b2-4719-b0ea-e470cda3148b) | Nov 10, 2026 |
+| Qualcomm | Engineer, Automotive Reliability 🇺🇸 | San Diego, CA, US | eightfold_pcsx | Masters | [Apply](https://careers.qualcomm.com/careers/job/446722062471) | Nov 10, 2026 |
 | AMD | Fellow, Agentic AI Software 🇺🇸 | US,TX,Austin | jibe | - | [Apply](https://careers.amd.com/careers-home/jobs/96895) | Nov 06, 2026 |
 | StubHub | Software Engineer I (New Grad) - Consumer Experience 🇺🇸 | New York, New York, United States | greenhouse | New Grad | [Apply](https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101) | Nov 05, 2026 |
 | Shield AI | Staff Autonomy Engineer- Behavior and Motion Planning (R6007) 🇺🇸 | San Diego, CA, US | ashby | - | [Apply](https://jobs.ashbyhq.com/shield/f3b10e8f-51b7-42e6-94d1-075934eeb716) | Nov 05, 2026 |
@@ -325,7 +326,6 @@ how to fork, how to add companies, and how filtering works.
 | SpaceX | New Graduate Engineer, Security Software (Starshield) 🇺🇸 | Hawthorne, CA | greenhouse | New Grad | [Apply](https://boards.greenhouse.io/spacex/jobs/8802882002?gh_jid=8802882002) | Sep 11, 2026 |
 | SpaceX | New Graduate Engineer, Security Software (Starshield) 🇺🇸 | Washington, DC | greenhouse | New Grad | [Apply](https://boards.greenhouse.io/spacex/jobs/8802897002?gh_jid=8802897002) | Sep 11, 2026 |
 | SpaceX | New Graduate Engineer, Power Generation (Starship) 🇺🇸 | Starbase, TX | greenhouse | New Grad | [Apply](https://boards.greenhouse.io/spacex/jobs/8803009002?gh_jid=8803009002) | Sep 11, 2026 |
-| Adobe | Machine Learning Engineer 🇺🇸 | San Jose | workday | - | [Apply](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/Machine-Learning-Engineer_R171719) | Sep 11, 2026 |
 | SpaceX | Software Engineer, Test Engineering and Operations 🇺🇸 | Hawthorne, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8796056002?gh_jid=8796056002) | Sep 10, 2026 |
 | SpaceX | Security Software Engineer (Starshield) 🇺🇸 | Hawthorne, CA | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8795658002?gh_jid=8795658002) | Sep 10, 2026 |
 | SpaceX | Security Software Engineer (Starshield) 🇺🇸 | Washington, DC | greenhouse | - | [Apply](https://boards.greenhouse.io/spacex/jobs/8795665002?gh_jid=8795665002) | Sep 10, 2026 |
@@ -633,6 +633,7 @@ how to fork, how to add companies, and how filtering works.
 |---------|------|----------|--------|-----------|-------|-------------|
 | ~~Adobe~~ | ~~2027 University Graduate - Research Scientist 🇺🇸~~ | 4 Locations | workday | New Grad | Closed | Dec 23, 2026 |
 | ~~Nvidia~~ | ~~Software Engineer, Full Stack - New College Grad 2027 🇺🇸~~ | US, CA, Santa Clara | workday | New Grad | Closed | Dec 22, 2026 |
+| ~~Zillow~~ | ~~Industry Data Support Consultant 🇺🇸~~ | Remote-USA | workday | - | Closed | Dec 22, 2026 |
 | ~~Nvidia~~ | ~~System Software Engineer - New College Grad 2027 🇺🇸~~ | US, CA, Santa Clara | workday | New Grad | Closed | Dec 21, 2026 |
 | ~~Qualcomm~~ | ~~#Digital Hardware Engineer 🇺🇸~~ | Boulder, CO, US | eightfold_pcsx | - | Closed | Dec 18, 2026 |
 | ~~Nvidia~~ | ~~Developer Technology Engineer, AI - New College Grad 2026 🇺🇸~~ | 6 Locations | workday | New Grad | Closed | Dec 17, 2026 |
@@ -643,10 +644,8 @@ how to fork, how to add companies, and how filtering works.
 | ~~Adobe~~ | ~~2027 University Graduate - Research Scientist/Engineer 🇺🇸~~ | San Jose | workday | New Grad | Closed | Dec 15, 2026 |
 | ~~GitHub~~ | ~~Software Engineer I, Managed Identity 🇺🇸~~ | US Remote | jibe | Early Career | Closed | Dec 15, 2026 |
 | ~~Adobe~~ | ~~Software Development Engineer - 2027 University Graduate 🇺🇸~~ | Seattle | workday | New Grad | Closed | Dec 14, 2026 |
-| ~~Qualcomm~~ | ~~#Engineer - Modem Technologies 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Dec 14, 2026 |
 | ~~Qualcomm~~ | ~~ML Engineer 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Dec 11, 2026 |
 | ~~Qualcomm~~ | ~~IPS Hardware Support Engineering Technician 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Dec 10, 2026 |
-| ~~Qualcomm~~ | ~~Associate Data Scientist 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Dec 10, 2026 |
 | ~~Nvidia~~ | ~~Deep Learning Computer Architect - New College Grad 2027 🇺🇸~~ | 2 Locations | workday | New Grad | Closed | Dec 09, 2026 |
 | ~~Qualcomm~~ | ~~Machine Learning, Engineer – Model Optimization & Quantization 🇺🇸~~ | Santa Clara, CA, US | eightfold_pcsx | - | Closed | Dec 09, 2026 |
 | ~~Cerebras~~ | ~~Power Validation Engineer New Grad 🇺🇸~~ | Sunnyvale, CA | ashby | New Grad | Closed | Dec 09, 2026 |
@@ -658,6 +657,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Qualcomm~~ | ~~Engineering Technician 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | - | Closed | Dec 07, 2026 |
 | ~~Adobe~~ | ~~2027 University Graduate - Research Scientist/Engineer 🇺🇸~~ | San Jose | workday | New Grad | Closed | Dec 07, 2026 |
 | ~~Adobe~~ | ~~2027 University Graduate - Research Scientist 🇺🇸~~ | San Jose | workday | New Grad | Closed | Dec 07, 2026 |
+| ~~Nvidia~~ | ~~AI and Quant DevTech Engineer - New College Grad 2027 🇺🇸~~ | 3 Locations | workday | New Grad | Closed | Dec 03, 2026 |
 | ~~Nvidia~~ | ~~Applied AI Engineer, Hardware Infrastructure - New College Grad 2027 🇺🇸~~ | US, CA, Santa Clara | workday | New Grad | Closed | Dec 03, 2026 |
 | ~~Nvidia~~ | ~~C++ Software Engineer, Chip Design Tools - New College Grad 2027 🇺🇸~~ | US, CA, Santa Clara | workday | New Grad | Closed | Dec 03, 2026 |
 | ~~Aurora Innovation~~ | ~~Software Engineer - Customer Experience 🇺🇸~~ | Dallas, TX | ashby | - | Closed | Dec 03, 2026 |
@@ -691,7 +691,6 @@ how to fork, how to add companies, and how filtering works.
 | ~~Shield AI~~ | ~~Engineer I, Software - Perception - New Grad - 6135 🇺🇸~~ | Arlington, VA, US | ashby | PhD Student, MS Student, BS Student, New Grad | Closed | Nov 11, 2026 |
 | ~~Microsoft~~ | ~~Software Development Engineer 🇺🇸~~ | Redmond, WA, US | microsoft | - | Closed | Nov 11, 2026 |
 | ~~Adobe~~ | ~~2027 University Graduate - Data Scientist 🇺🇸~~ | San Jose | workday | New Grad | Closed | Nov 11, 2026 |
-| ~~Qualcomm~~ | ~~Engineer, Automotive Reliability 🇺🇸~~ | San Diego, CA, US | eightfold_pcsx | Masters | Closed | Nov 10, 2026 |
 | ~~Roblox~~ | ~~Software Engineer, ROS Open Platform & AI Enablement 🇺🇸~~ | San Mateo, CA, United States | greenhouse | - | Closed | Nov 10, 2026 |
 | ~~AMD~~ | ~~FPGA Design and Timing Modeling Engineer 🇺🇸~~ | US,CA,Home Office_Area1 | jibe | - | Closed | Nov 10, 2026 |
 | ~~Cursor~~ | ~~Software Engineer, Research Tooling 🇺🇸~~ | Palo Alto, CA | ashby | - | Closed | Nov 10, 2026 |
@@ -976,6 +975,7 @@ how to fork, how to add companies, and how filtering works.
 | ~~Intuit~~ | ~~Software Engineer 1 🇺🇸~~ | Atlanta, GA | linkedin | Early Career | Closed | Sep 11, 2026 |
 | ~~Intuit~~ | ~~Software Engineer 1 🇺🇸~~ | San Diego, CA | linkedin | Early Career | Closed | Sep 11, 2026 |
 | ~~CoreWeave~~ | ~~Software Engineer 🇺🇸~~ | Bellevue, WA / Sunnyvale, CA / San Francisco, CA / Livingston, NJ / Manhattan, NY / Philadelphia, PA / Dallas, TX | greenhouse | - | Closed | Sep 11, 2026 |
+| ~~Adobe~~ | ~~Machine Learning Engineer 🇺🇸~~ | San Jose | workday | - | Closed | Sep 11, 2026 |
 | ~~Adobe~~ | ~~Machine Learning Engineer 🇺🇸~~ | San Jose | workday | - | Closed | Sep 11, 2026 |
 | ~~Plaid~~ | ~~2027 SWE Plintern 🇺🇸~~ | USA - CA - SF Office | ashby | New Grad | Closed | Sep 10, 2026 |
 | ~~Stripe~~ | ~~Data Analyst, SF 🇺🇸~~ | San Francisco | greenhouse | - | Closed | Sep 10, 2026 |
