@@ -23,7 +23,7 @@ how to fork, how to add companies, and how filtering works.
 - **All-time tracked:** 1131
 - **Active companies:** 183
 - **Last run (raw / matched):** 45179 postings fetched, 552 passed filters
-- **Last updated:** `2027-01-01 18:20 UTC`
+- **Last updated:** `2027-01-01 19:19 UTC`
 
 ## Legend
 
